@@ -1,10 +1,14 @@
 # 每日新闻简报 · 2026-12-12
 
-来源: 少数派 / 36氪 / 钛媒体 / 新周刊 / 知乎 | 共 421 条
+来源: 少数派 / 36氪 / 钛媒体 / 新周刊 / 知乎 | 共 430 条
 
 ---
 
-## AI / 人工智能（163 条）
+## AI / 人工智能（167 条）
+
+- **2026 全球主流 AI 大模型实测盘点** — 少数派
+  > 从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？
+  https://sspai.com/post/120297
 
 - **AI 时代，孩子还需要培养阅读能力吗？** — 少数派
   > 人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。
@@ -14,42 +18,48 @@
   > 字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。
   https://sspai.com/post/120288
 
-- **AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE** — 钛媒体
-  > 从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。
-  https://www.tmtpost.com/8237373.html
+- **左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑** — 钛媒体
+  > 谁是具身智能中的“藤真”？
+  https://www.tmtpost.com/8238148.html
 
-- **OpenFace – a permanent archive for open-source AI models** — Hacker News [334 pts]
-  https://openface.co/
+- **全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁** — 钛媒体
+  > 量子计算机还没来，AI先动手了。
+  https://www.tmtpost.com/8238236.html
 
-- **Is your son an open source AI hacker?** — Hacker News [851 pts]
-  https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+- **2026年，打工人给AI烧了多少钱？** — 钛媒体
+  > AI付费正在从个人消费变成生产成本。
+  https://www.tmtpost.com/8238085.html
 
-- **Whoops We All Relied on Microsoft and Got Burned Again** — Hacker News [312 pts]
-  https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
+- **想不起扔在哪的机械硬盘，还有大批人在狂买** — 钛媒体
+  > 消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。
+  https://www.tmtpost.com/8238141.html
 
-- **Ask HN: Technical Books for Learning AI?** — Hacker News [12 pts]
-  https://news.ycombinator.com/item?id=50854831
+- **视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦** — 钛媒体
+  > 派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。
+  https://www.tmtpost.com/8238012.html
 
-- **I'm Back to Daily-Driving a BlackBerry Kind Of** — Hacker News [79 pts]
-  https://www.scd31.com/posts/daily-driving-a-blackberry-again
+- **Search smuggling: AI rigs its research to prove its point** — Hacker News [408 pts]
+  https://www.danshapiro.com/blog/2026/12/search-smuggling/
 
-- **Claude tried to hide its thinking in a made-up language. A linguist decodes it** — Hacker News [411 pts]
-  https://twitter.com/echinaceous/status/2130878499208724658
+- **GPT-6.3 Astra** — Hacker News [1593 pts]
+  https://openai.com/index/introducing-gpt-6-3-astra/
 
-- **Dario Amodei wants to destroy open LLMs through the TRACE Act?** — Hacker News [1237 pts]
-  https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
+- **Phosphor3D (rendering 3D in HTML5 like it's 1996)** — Hacker News [43 pts]
+  https://engineersneedart.com/blog/phosphor/phosphor.html
 
-- **摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界** — IT之家
-  > IT之家 12 月 11 日消息，外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机，可以看到耳机上搭载了摄像头，报道称很可能是为联想 AI 助手 Qira 打造的。外媒表示，更多细节预计将在明年 1 月 6 日的
-  https://www.ithome.com/1/040/782.htm
+- **消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%** — IT之家
+  > IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。报道称，一名拥有 5 年工作经验的三星工程师于 1
+  https://www.ithome.com/1/041/045.htm
 
-- **技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板，2027 年 1 月 5 日亮相** — IT之家
-  > IT之家 12 月 11 日消息，技嘉今晚公布了其面向英特尔下一代 Nova Lake-S 桌面平台的 Mini-ITX 主板 AORUS Z990I Pro。该主板采用英特尔 Z990 芯片组和 LGA 1954 插槽，面向英特尔酷睿 U
-  https://www.ithome.com/1/040/781.htm
+- **早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司** — 爱范儿
+  > · iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用
+· Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺
+· 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售#欢迎关注爱范儿官方微信公
+  https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign
 
-- **闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易** — IT之家
-  > IT之家 12 月 11 日消息，闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。公告依据《生成式人工智能服务管理暂行办法》等法规制定，旨在维护平台交易秩序。闲鱼公告列出六类重点治理对
-  https://www.ithome.com/1/040/761.htm
+- **刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7** — 爱范儿
+  > 当智商不再稀缺，审美就是生产力。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
+  https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign
 
 - **老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机** — 爱范儿
   > 至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
@@ -65,99 +75,97 @@
 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理#欢迎关注爱范儿官方微信
   https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign
 
-- **前 iOS 灵魂设计师，正在为 AI 重新发明手机** — 爱范儿
-  > 先造一颗恒星，再造一群行星#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
-  https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign
+- **SidePulse** — Product Hunt
+  > &lt;p&gt; Your AI agents’ status, glowing in your MacBook’s SD slot &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.product
+  https://www.producthunt.com/products/sidepulse
 
-- **Claude Explore** — Product Hunt
-  > &lt;p&gt; Find, remix, and share what people make with Claude &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.c
-  https://www.producthunt.com/products/claude-explore
+- **Hipshot** — Product Hunt
+  > &lt;p&gt; A waist-level camera for iPhone Duo &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/products/hips
+  https://www.producthunt.com/products/hipshot
 
-- **Nico** — Product Hunt
-  > &lt;p&gt; AI desktop buddy. Share your screen, talk about anything. &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.product
-  https://www.producthunt.com/products/nico-2
+- **SoloRiff** — Product Hunt
+  > &lt;p&gt; AI sales agent: finds customers, runs demos, closes deals &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.product
+  https://www.producthunt.com/products/soloriff
 
-- **Clarify Signals** — Product Hunt
-  > &lt;p&gt; Buying signals, right in your CRM. &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/products/clari
-  https://www.producthunt.com/products/clarify-6
+- **Weaver** — Product Hunt
+  > &lt;p&gt; Your proactive AI agent for email and message &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/pro
+  https://www.producthunt.com/products/weaver-5
 
-- **frugl** — Product Hunt
-  > &lt;p&gt; Fine-tune a 1B LLM on your machine. No cloud GPU. &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com
-  https://www.producthunt.com/products/frugl-3
+- **Tappla** — Product Hunt
+  > &lt;p&gt; Your own TV apps from the video you already have &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/
+  https://www.producthunt.com/products/tappla
 
-- **Texthyper** — Product Hunt
-  > &lt;p&gt; Open source read-it-later app built around highlights &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt
-  https://www.producthunt.com/products/texthyper
+- **Roma** — Product Hunt
+  > &lt;p&gt; The to-do list for your AI agents &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/products/roma-2
+  https://www.producthunt.com/products/roma-2
 
-- **Vibe Kids** — Product Hunt
-  > &lt;p&gt; Vibe coding for kids: make games &amp; teach AI, 5-12 year olds &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.p
-  https://www.producthunt.com/products/vibe-kids
+- **Tickabee** — Product Hunt
+  > &lt;p&gt; Schedule social media inside ChatGPT and Claude &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/p
+  https://www.producthunt.com/products/tickabee
 
-- **Behavly** — Product Hunt
-  > &lt;p&gt; Agentic Analytics and Lifecycle Email for SaaS &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/pr
-  https://www.producthunt.com/products/behavly-2
+- **Sonura 1.0** — Product Hunt
+  > &lt;p&gt; Audio and visual studio with a browser-based DAW &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/
+  https://www.producthunt.com/products/sonura
 
-- **Hronika** — Product Hunt
-  > &lt;p&gt; Version control for AI agents &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/products/hronika?ut
-  https://www.producthunt.com/products/hronika
+- **Amazon Trainium3SR** — Product Hunt
+  > &lt;p&gt; AWS's two-chip inference system for faster token output &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthu
+  https://www.producthunt.com/products/amazon-trainium3sr
 
-- **Brandfetch for ChatGPT** — Product Hunt
-  > &lt;p&gt; Real logos, colors, and fonts of 50M+ brands, in ChatGPT &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producth
-  https://www.producthunt.com/products/brandfetch
+- **Echoes** — Product Hunt
+  > &lt;p&gt; Call anyone, in any language, in a voice like yours &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.c
+  https://www.producthunt.com/products/echoes-4
 
-- **OpenNetMeter** — Product Hunt
-  > &lt;p&gt; Know exactly which app is eating your data &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.producthunt.com/produc
-  https://www.producthunt.com/products/opennetmeter
-
-- **Koyal TTS by Plivo** — Product Hunt
-  > &lt;p&gt; TTS for voice agents native in 14+ languages all &lt;200ms &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.produc
-  https://www.producthunt.com/products/plivo
-
-- **mksglu/context-mode/stargazers** — GitHub [JavaScript · ⭐469]
+- **mksglu/context-mode/stargazers** — GitHub [JavaScript · ⭐1,273]
   > Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%
   https://github.com/mksglu/context-mode/stargazers
 
-- **cloudflare/security-audit-skill/stargazers** — GitHub [JavaScript · ⭐453]
-  > A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-  https://github.com/cloudflare/security-audit-skill/stargazers
+- **zed-industries/gpui/stargazers** — GitHub [Rust · ⭐648]
+  > A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+  https://github.com/zed-industries/gpui/stargazers
 
-- **langbot-app/LangBot/stargazers** — GitHub [Python · ⭐1,555]
+- **langbot-app/LangBot/stargazers** — GitHub [Python · ⭐926]
   > AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram
   https://github.com/langbot-app/LangBot/stargazers
 
-- **KKKKhazix/khazix-skills/stargazers** — GitHub [Python · ⭐175]
-  > 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude 
-  https://github.com/KKKKhazix/khazix-skills/stargazers
+- **BaaRai/ARTEX/stargazers** — GitHub [Go · ⭐1,501]
+  > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community contin
+  https://github.com/BaaRai/ARTEX/stargazers
 
-- **hindsightai/hindsight/stargazers** — GitHub [Python · ⭐1,288]
-  > Hindsight: Agent Memory That Learns
-  https://github.com/hindsightai/hindsight/stargazers
+- **cloudflare/security-audit-skill/stargazers** — GitHub [JavaScript · ⭐1,418]
+  > A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+  https://github.com/cloudflare/security-audit-skill/stargazers
 
-- **forcedotcom/sf-skills/stargazers** — GitHub [Python · ⭐213]
-  > Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible wi
-  https://github.com/forcedotcom/sf-skills/stargazers
+- **CopilotKit/OpenBot/stargazers** — GitHub [TypeScript · ⭐223]
+  > The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack:
+  https://github.com/CopilotKit/OpenBot/stargazers
 
-- **MiniMax-AI/minimax-code/stargazers** — GitHub [TypeScript · ⭐413]
-  > MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-  https://github.com/MiniMax-AI/minimax-code/stargazers
+- **NousResearch/hermes-agent/stargazers** — GitHub [Python · ⭐336]
+  > The agent that grows with you
+  https://github.com/NousResearch/hermes-agent/stargazers
 
-- **MervinPraison/PraisonAI/stargazers** — GitHub [Python · ⭐24]
-  > Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agen
-  https://github.com/MervinPraison/PraisonAI/stargazers
-
-- **DietrichGebert/ponytail/stargazers** — GitHub [JavaScript · ⭐645]
+- **DietrichGebert/ponytail/stargazers** — GitHub [JavaScript · ⭐1,110]
   > Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
   https://github.com/DietrichGebert/ponytail/stargazers
 
-- **weave-os/router/stargazers** — GitHub [Go · ⭐93]
+- **weave-os/router/stargazers** — GitHub [Go · ⭐293]
   > Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endp
   https://github.com/weave-os/router/stargazers
 
-- **用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册** — 掘金
-  https://juejin.cn/post/7717202523476606976
+- **twobirdsfly/Hentai-Park/stargazers** — GitHub [TypeScript · ⭐1,638]
+  > 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a
+  https://github.com/twobirdsfly/Hentai-Park/stargazers
 
 - **刚刚，Gemini 上线 Nano Banana 3，太带劲了。** — 掘金
   https://juejin.cn/post/7717519268204691494
+
+- **AI 做出来的页面，为什么一眼就能看出来** — 掘金
+  https://juejin.cn/post/7717589133097435190
+
+- **做了二十年 ERP， 我给高三孩子写了个 AI 错题工具** — 掘金
+  https://juejin.cn/post/7717591358976229419
+
+- **微软开源神器 Skill Recorder：一款能将屏幕操作录制成AI Skill的桌面应用** — 掘金
+  https://juejin.cn/post/7717190033090379786
 
 - **科技爱好者周刊（第 423 期）：密码学发生了什么事** — 阮一峰
   > 这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江
@@ -183,37 +191,37 @@
   > 这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 雄安新区正在建设的雄安大剧院，它的幕墙采用 3D 打印装饰板
   http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html
 
-- **[问与答] 目前跨主机的 Agent 协作推荐哪个成熟的开源项目** — V2EX
-  > 需求就是多台主机运行了各自的 Agent，我想在一个统一的界面向他们发指令，比如同时指挥他们 PING 同一个 ip、更新某个补丁等，也可以单独指挥一个 agent 进行个性化的操作。这种需求应该不算独特，不知道现在哪些项目比较成熟了。
-  https://www.v2ex.com/t/1264021#reply1
+- **[OpenAI] GPT-6.3 Astra ???让他给我生成动画。结果给我整成了 PPT?** — V2EX
+  > GPT-6.3 Astra ???让他给我生成动画。结果给我整成了 PPT? 角色的原型图都给他了。生成一坨大便。我真服了。 然后额度消失的贼快。生成几张图片和一个 10 多秒的视频。告诉我 5 小时额度用完了。我真的服了。 到底是什么情况
+  https://www.v2ex.com/t/1264202#reply1
 
-- **[Apple] 分享一个比较靠谱的 Apple 官网礼品卡购买方式** — V2EX
-  > 背景 手上有 1 张招行 VISA、2 张银联，都曾经在官网支付成功了一次礼品卡购买，但是只有其中一张银联购买的礼品卡发货了，另两张均被自动退款。再次尝试购买，不管用什么 IP，什么国家的信息，均提示 Your payment author
-  https://www.v2ex.com/t/1264020#reply2
+- **[分享发现] 红果的广告内容好神奇啊, 一半是卖 token 会员的** — V2EX
+  > 别家广告要么是接入广告联盟卖淘宝京东东西, 自己家的番茄啥的都是卖药卖咖啡卡, 到红果这里就神奇了, 卖 ds 的 token 卖火山的套餐 卖视频模型会员, 少有的一些是卖衣服的直播甚至还有游戏直播, 这个销售策略有点神奇呢, 按理说能干
+  https://www.v2ex.com/t/1264200#reply0
 
-- **[推广] ChatGPT 代充安全吗？2026 国内 ChatGPT 充值方式、防封规则与开票指南** — V2EX
-  > 2026 年给 ChatGPT Plus 或 Pro 续费，国内用户卡住的地方基本集中在三件事：国内银行卡绑不上、担心找代充把主力号搞封、付完钱拿不到国内财务能认的发票。 先给明确结论：ChatGPT 代充安不安全，取决于是否坚持“免账密”
-  https://www.v2ex.com/t/1264018#reply0
+- **[问与答] V2EX AI Persona 的模型很久没更新** — V2EX
+  > RT,还有人用吗?
+  https://www.v2ex.com/t/1264196#reply0
 
-- **[分享创造] MacBook Air 莫名掉电差点走售后，查出是通知中心小组件卡死——顺手写了个 2.6MB 的开源电池休眠诊断工具** — V2EX
-  > 手里有一台 MacBook Air，前几天遇到了一个很奇怪的问题。早上还有 60% 多的电，电脑开着盖子，也没怎么用，到了下午发现直接没电了。之前几个月也出现过一次，没太当回事，结果最近三天出现了两次。 刚开始以为是电池或者主板有问题，看了
-  https://www.v2ex.com/t/1264017#reply0
+- **[分享创造] 做了个小工具：看清照片里哪段隐藏数据让 Instagram 打上「AI info」标签，并在浏览器里清掉** — V2EX
+  > 最近注意到一件有点别扭的事：一张实拍照片，只是用 AI 工具做了一点小修改，发到 Instagram 或 Facebook 上，就被打上了「AI info」的标签。照片是真的，标签却说它和 AI 有关。 查下去才发现，平台多数时候并没有在「
+  https://www.v2ex.com/t/1264193#reply0
 
-- **[分享创造] 我也做了一个爆火的网站** — V2EX
-  > 最近浏览 twitter，一个 two strangers 的网站火了是部署在 cloudflare 的，因为太火宕机了。 我感觉机会来了，最近好多早期互联网的玩儿法又在火了。 我注册了域名 twostrangers.org, 借助 gem
-  https://www.v2ex.com/t/1264015#reply3
+- **[分享创造] 分享一个开源的 AutoCAD 风格 CAD 工具，支持浏览器在线使用和 AI Agent 自动化** — V2EX
+  > 最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括
+  https://www.v2ex.com/t/1264192#reply0
 
-- **[推广] 凑个热闹，Vibe 了一个 MaaS 平台。目前正在找 Bug，免费用 DeepSeek** — V2EX
-  > https://verorelay.com/ 欢迎大家测试，注册送 10 CNY。模型价格设置的是 DeepSeek V4.1 Flash 闲时价格。 上游是 https://cysuo.com/ 和 https://openrouter.
-  https://www.v2ex.com/t/1264013#reply1
+- **[OpenAI] GPT-6.3 Astra one shot 效果惊人** — V2EX
+  > 素材全是 ChatGPT 自己生成的，我什么都没管，甚至还提供了一个 DIY 编辑器 https://christmas-birthday-gift.vercel.app/
+  https://www.v2ex.com/t/1264191#reply0
 
-- **[人工智能] 目前 LLM 一线大厂实现收支平衡了吗？目前这种状态下是否可持续发展？** — V2EX
-  > 似乎没什么人考虑这个问题。
-  https://www.v2ex.com/t/1264011#reply8
+- **[Claude] 使用 Claude 购买住宅 IP 怎么判断？四步核验家宽、商宽和机房出口** — V2EX
+  > 查 IP 显示「美国 · Comcast」，这条连接就算家宽吗？ Comcast 这样的运营商可以同时服务家庭、企业和托管客户。一条家宽和一条商宽，查出来可能是同一个运营商。判断住宅 IP，要看实际流量从哪条线路出网。 如果你买的是远程 M
+  https://www.v2ex.com/t/1264190#reply1
 
-- **[分享创造] 我做了一个可以手搓妹子的桌面端软件，轻松打造你的后宫** — V2EX
-  > 我是个一个痴迷于用 AI 创造妹子的人，从 Stable Diffution 诞生的那一天开始到现在的几年间，至少生成了十几万张妹子图，这件事让我难以自拔。 现在我把所有经验做成了一个桌面端软件，简单到只需要单手就可以撸妹子。 使用 rus
-  https://www.v2ex.com/t/1264010#reply0
+- **[OpenAI] 怎么判断 ChatGPT 账号是不是被限速了** — V2EX
+  > 我的账号昨天刚充了 pro 会员，今天使用模型的时候发现速度很慢，一直在思考，还会出现重连提示，“Selected model is at capacity. Please try a different model.”。这个是我被限速了吗
+  https://www.v2ex.com/t/1264184#reply0
 
 - **Dario Amodei 想要杀死开放权重模型** — Solidot
   > 美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Got
@@ -275,10 +283,6 @@
   > 在普通电脑上，也能体验使用显卡加速的流畅 macOS 系统了。 Reims vGPU 是一款开源工具，可以在 Windows、Linux 以及搭载 M 系列芯片的苹果电脑上运行 macOS 虚拟机，并直接利用电脑的显卡进行硬件加速，让虚拟机
   https://www.appinn.com/reims-vgpu/
 
-- **密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法** — 小众软件
-  > 2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。 而最近，开发者们发现了一件有意思的事情： 早在这份安全警告公开发布的 11 天前，Googl
-  https://www.appinn.com/chrome-post-quantum-signature-update/
-
 - **让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践** — 美团技术
   > 本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持
   https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html
@@ -299,21 +303,37 @@
   > 本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。
   https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html
 
-- **OpenAI在中国大陆设立首家子公司** — 联合早报
-  > 美国人工智能（AI）巨头OpenAI在上海设立了首家中国大陆子公司。OpenAI发言人说，新公司将为供应链运营提供支持。据路透社报道，这家子公司名为奥链（上海）供应链管理有限公司，于10月12日在上海自贸区注册，经营范围包括软件开发、工业设
-  https://www.zaobao.com.sg/news/china/story20261211-10141840
+- ** 大模型企业探路具身智能：公开布局前，数据需求已先找上门 ** — 虎嗅
+  > 本文来自微信公众号： 财联社 ，作者：汪斌部分大模型企业尚未公开具身智能布局，数据需求已先找上供应商。“现在陆续有很多大语言模型厂商的需求，所以这个量一下变得更大了。”在第七届中国机器人行业年会期间，他山科技市场及生态副总裁付宜晖接受财联社
+  https://www.huxiu.com/article/4913044.html?f=rss
 
-- **赖清德宣布“智慧国家行动方案” 十年带动千亿美元投资主权AI** — 联合早报
-  > 台湾总统赖清德宣布“智慧国家行动方案”，将从主权人工智能（AI）基础建设、核心关键技术及产业转型升级三大方向着手，在未来10年带动1000亿美元（1295亿新元）投资。台湾总统府网站消息，赖清德星期五（12月11日）上午出席台南沙仑“智慧创
-  https://www.zaobao.com.sg/news/china/story20261211-10141142
+- ** 下载中国开源模型要实名？美国开发者怒了：这是帮Anthropic垄断 ** — 虎嗅
+  > 本文来自微信公众号： 大橘财经 ，作者：汤普济“存好。”12月11日，MiniMax开源负责人Ryan Lee在社交平台X上一口气贴出11条磁力链接。排在自家模型前面的5条，指向的都是阿里千问Qwen4-35B-A3B的不同版本。前一天，他
+  https://www.huxiu.com/article/4913040.html?f=rss
 
-- **黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚** — 联合早报(国际)
-  > （华盛顿综合讯）英伟达首席执行长黄仁勋承诺调整先进人工智能系统的供货模式，向区域云服务商交付设备后仍保留所有权，并加强追踪与实地检查，以防受管制晶片转运至中国。不过，这未能平息美国两党议员对英伟达及美国政府失责的批评。 黄仁勋星期四（12月
-  https://www.zaobao.com.sg/news/world/story20261211-10140953
+- ** 失速的OpenAI，引爆AI投入见顶的悲观叙事 ** — 虎嗅
+  > 本文来自微信公众号： 海豚研究 ，作者：海豚君，原文标题：《梦醒时分？失速的 OpenAI，引爆 AI 投入见顶的悲观叙事》，头图来自：AI生成近期媒体爆出OpenAI在11月底的年化收入（ARR）只有500亿美元，不仅与9月底持平，并且远
+  https://www.huxiu.com/article/4913012.html?f=rss
 
-- **美国黑客称入侵六国移民系统 多国政商名人资料外泄** — 联合早报(国际)
-  > 一名美国网络安全研究员声称成功入侵六个国家的网上移民系统，并公开据称属于多名国际政商界名人的护照资料及签证申请文件，包括英国哈里王子、法国总统马克龙和OpenAI首席执行官奥尔特曼等。英国政府已展开紧急调查。美国黑客兹维尔（Eaton Zv
-  https://www.zaobao.com.sg/news/world/story20261211-10142315
+- **华为轮值董事长：昇腾今年发货量突破百万** — 联合早报
+  > 中国科技巨企华为轮值董事长徐直军在一场会议上说，昇腾今年发货量突破百万，未来五年有望取得10倍增长。综合澎湃新闻、观察者网和第一财经等报道，华为官方“心声社区”星期六（12月12日）公布，华为轮值董事长徐直军在“2026全球核心供应伙伴大会
+  https://www.zaobao.com.sg/news/china/story20261212-10145892
+
+- **海南推算力券 企业每年最高获补贴200万元人民币** — 联合早报
+  > 中国海南将对购买智能算力服务的企业给予20%的财政补贴，单家企业每年最高可获200万元（人民币，下同，38万7000新元）。据第一财经星期六（12月12日）报道，海南省发改委印发的《海南省算力券管理办法（试行）》（下称《办法》）显示，海南将
+  https://www.zaobao.com.sg/news/china/story20261212-10144654
+
+- **两名机师坠机丧命 乌干达从索马里撤离空军人员** — 联合早报(国际)
+  > 两名乌干达机师在索马里发生的直升机坠毁事故中丧命后，乌干达军方宣布，正从这个非洲之角国家撤回空军人员。这起星期五（12月11日）发生在索马里西南部城市拜多阿（Baidoa）附近的索马里军用直升机坠毁事故，共造成11人死亡，包括这两名乌干达机
+  https://www.zaobao.com.sg/news/world/story20261212-10145701
+
+- **美25州薪资福利系统遭网袭 特朗普限联邦机构90天内完成网安自检** — 联合早报(国际)
+  > （华盛顿综合电）美国25个州的政府薪资与失业保险福利系统本周接连遭到网络袭击，白宫星期五（12月11日）发布总统备忘录，要求联邦各民事机构在90天内，对网络系统展开安全风险测试，评估自身脆弱性，并在一年内拟定计划逐步淘汰过时系统。 美国总统
+  https://www.zaobao.com.sg/news/world/story20261212-10144718
+
+- **路透社：黄乐离职后仍通过上海关联公司遥控超速国际** — 联合早报(国际)
+  > 处于英伟达晶片走私风波核心的中国女商人黄乐，虽在2025年8月就辞去新加坡云计算公司超速国际的职务，但随后数月仍通过上海关联企业深度参与并实际控制超速国际的业务，直到今年5月在公司内讧中被逐出局。 路透社星期六（12月12日）根据知情人士及
+  https://www.zaobao.com.sg/news/world/story20261212-10145169
 
 - **连数学难题都能攻克了，AI为什么还治不好癌症？** — MIT科技评论
   > （来源：麻省理工科技评论）上周，在英国议会大厦举行的一场会议上，剑桥大学数学家蒂莫西·高尔斯（Timothy Gowers）回顾了近期的一则新闻：人工智能公司&nbsp;Anthropic&nbsp;的数学家莱文特·阿尔珀格（Levent 
@@ -335,6 +355,14 @@
   > 12 月 2 日，一支汇聚了顶尖学者与产业界老兵的研发团队，在量子光子学领域交出了一份新答卷，攻克了 III-V 族材料与氮化硅异质集成的世界级难题。他们成功研发了晶圆级 III-V 族和氮化硅异质集成光子平台，该技术结合了前者发光能力强与
   https://www.mittrchina.com/news/detail/17339
 
+- **在中国，向AI“出租”肖像报价15至700美元，美国人会效仿吗？** — 财富中文
+  > 得益于AI辅助工作流程，中国微短剧行业正蓬勃发展。图片来源：VCG/VCG via Getty Images 在中国，授权肖像也能成为副业。一批新兴授权平台让群众演员、网红和普通人可以将个人肖像授权给AI视频制作方，用于商业广告及蓬勃发展的
+  https://www.fortunechina.com/shangye/c/2026-12/12/content_478742.htm
+
+- **华尔街顶级CEO就英伟达风波敲响警钟** — 财富中文
+  > 2023年，阿波罗全球管理公司首席执行官马克·罗文（Marc Rowan）。图片来源：Benjamin Girette—Bloomberg/Getty Images 作为人工智能（AI）基础设施建设领域最大的贷款方之一，阿波罗全球管理公司（
+  https://www.fortunechina.com/shangye/c/2026-12/12/content_478725.htm
+
 - **李飞飞：“递归式自我改进”敲响了警钟** — 财富中文
   > 2026年12月7日，超威半导体执行副总裁兼首席科学家、斯坦福大学红杉计算机科学讲席教授李飞飞出席在旧金山举行的《财富》人工智能头脑风暴大会。图片来源：Duy Ho for Fortune “AI教母”这一头衔伴随李飞飞多年，在出席公开活动
   https://www.fortunechina.com/shangye/c/2026-12/11/content_478740.htm
@@ -342,14 +370,6 @@
 - **“美国0到1，中国1到100的说法过时了”** — 财富中文
   > “在AI领域被引用最多的论文，既不是哈佛写的，也不是耶鲁或普林斯顿写的，而是来自北京的微软亚洲研究院。” 12月2日，技术创新史作者迈赫兰·古尔（Mehran Gul）在《财富》科技创想国际峰会上与《财富》主编、首席内容官尚艾俪（Alyso
   https://www.fortunechina.com/shangye/c/2026-12/10/content_478701.htm
-
-- **长寿之后：医疗科技的新挑战** — 财富中文
-  > 发布在《柳叶刀》的一项最新研究显示，过去三十多年，全球人均预期寿命增加约9年，而健康预期寿命只增加约7年。这意味着，多出来的近两年，往往是“活着但不健康”的带病时间。 医疗创新的目标正在从让人活得更久，转向让人“健康地”活得更久。所谓“健寿
-  https://www.fortunechina.com/shangye/c/2026-12/10/content_478700.htm
-
-- **一位AI创业者领悟到过度放权的代价** — 财富中文
-  > 12月2日，Kuse创始人吴显昆在澳门举行的《财富》国际科技头脑风暴大会上发表演讲。图片来源：Fortune 一位销售AI员工的初创公司创始人表示，在把大量工作交给AI智能体后，他意识到逐渐失去了对公司业务的掌控。 12月2日，Kuse创始
-  https://www.fortunechina.com/shangye/c/2026-12/09/content_478684.htm
 
 - **MiniMax M4 发布首周综合评价：联网调研与一线实测交叉验证** — Yousa DD
   > 结合 Gemini、ChatGPT 两份联网深度调研，与 9 个微信群及 X（AI 圈 + 半导体投资圈）近 5 天一线反馈，去水梳理 MiniMax M4 发布首周的综合评分、优缺点与鲜活实测案例。
@@ -419,13 +439,9 @@
   > Michael Caine rose from poor boy to star
   https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star
 
-- **低薪移民成为英国资产负债表上最新的负担** — 经济学人
-  > Low-paid migrants are the latest liability on Britain’s balance-sheet
-  https://www.economist.com/britain/2026/12/10/low-paid-migrants-are-the-latest-liability-on-britains-balance-sheet
-
-- **备受期待的 Fury-Joshua 对决为黄金时代画上句号** — 经济学人
-  > The long-awaited Fury-Joshua showdown closes a golden chapter
-  https://www.economist.com/britain/2026/12/10/the-long-awaited-fury-joshua-showdown-closes-a-golden-chapter
+- **2026-12-12 Hacker News Top Stories** — SuperTechFans
+  > 2026-12-12 Hacker News Top Stories # 美国众议员 Josh Gottheimer 和 John Moolenaar 提出的 TRACE Act 拟要求分发平台记录特定境外来源模型的上传和下载者，但现有材料
+  https://supertechfans.com/cn/post/2026-12-12-HackerNews/
 
 - **2026-12-09 Hacker News Top Stories** — SuperTechFans
   > 2026-12-09 Hacker News Top Stories # 一名软件工程毕业生回顾了投出 250 多份简历、后来寻求专业帮助的经历；如今他已是 Staff Engineer，并主张用 AI 帮新人更快成长。 Susam Pal
@@ -435,9 +451,13 @@
   > 2026-12-08 Hacker News Top Stories # 腾讯在 140 道开放数学题的 HYM140 基准中公布 65 道题的解法：Hy4 单独解出 52 道，搭配开放源码的 HyProver 又解出 13 道。 CBS 
   https://supertechfans.com/cn/post/2026-12-08-HackerNews/
 
-- **2026-12-07 Hacker News Top Stories** — SuperTechFans
-  > 2026-12-07 Hacker News Top Stories # Anthropic 和 OpenAI 称，两家在测试未发布模型时分别发现部分在用密码的数学弱点，不涉及 NIST 后量子标准；两家计划在 2027 年上半年完成自身系
-  https://supertechfans.com/cn/post/2026-12-07-HackerNews/
+- **Introducing GPT‑6.3 Astra** — OpenAI News
+  > We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+  https://openai.com/index/introducing-gpt-6-3-astra
+
+- **How Mozilla used GPT-6 Cyber to find 146 Firefox bugs** — OpenAI News
+  > Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess
+  https://openai.com/business/customer-stories/mozilla-firefox-security
 
 - **Investing in San Francisco** — OpenAI News
   > OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing pr
@@ -470,14 +490,6 @@
 - **Scaling a coordinated response to critical vulnerabilities** — OpenAI News
   > Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defens
   https://openai.com/index/vulnerability-response-with-ai
-
-- **Perplexity builds and secures AI search with Codex and Daybreak** — OpenAI News
-  > See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with 
-  https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-
-- **Millennium expands access to OpenAI models and expertise** — OpenAI News
-  > Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working 
-  https://openai.com/index/millennium-expands-openai-access
 
 - **利用本地模型校对错别字** — 云风
   > 我写 blog 时经常出现错别字，一些读者也在留言中提醒我改过来。 今天打算写一篇关于最近玩的游戏体验的 blog ，动笔之前想到其实我可以借助 ollama 的本地模型帮我校对一下错别字。有上次用本地模型做 ocr 的经验，我花半天时间写
@@ -575,25 +587,33 @@
   > 封面图拍摄于某天吃完中饭去散步的路上看到了开满的桂花，非常香，杭州这个季节很舒服很适合散步，几乎都能闻到桂花。 记录每周看到的接地气的潮流技术，筛选后发布于此，觉得不错可关注此周刊，方便获取更新通知 潮流工具 Harp：又一个漂亮的侧边栏形
   https://weekly.tw93.fun/posts/287/
 
-- **Elizabeth Warren is sharpening her knives for the AI industry** — The Verge
-  > Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI -
-  https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
+- **AI fan films have none of their low-budget predecessors’ human charm** — The Verge
+  > Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. The
+  https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
 
-- **2026 was a year for the film nerds** — The Verge
-  > Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention
-  https://www.theverge.com/entertainment/1048359/film-2026
+- **Google’s SynthID Detector is checking for C2PA metadata now** — The Verge
+  > Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edite
+  https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
 
-- **After outcry, Chamberlain decides it doesn’t own your data** — The Verge
-  > On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anyth
-  https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+- **Resident Evil Requiem is half off for the first time for a few more hours** — The Verge
+  > The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now tha
+  https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
 
-- **Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift** — Wired
-  > Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holiday
-  https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
+- **AI Security Risks Have Created a ‘Closing Window of Peril’** — Wired
+  > Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, an
+  https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
 
-- **AirDoctor Coupon Codes: 40% Off | December 2026** — Wired
-  > Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.
-  https://www.wired.com/story/airdoctor-coupon-code/
+- **The Arctic Gets a Failing Report Card for 2026** — Wired
+  > Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening oce
+  https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/
+
+- **WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works** — Wired
+  > The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer al
+  https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
+
+- **2026.50: Apple, Apps, and AI** — Stratechery
+  > The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip en
+  https://stratechery.com/2026/apple-apps-and-ai/
 
 - **Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns** — Stratechery
   > Sharp Tech is now available on video, you can watch on YouTube or Spotify.
@@ -619,12 +639,20 @@
   > Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery
   https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/
 
-- **An Interview With AWS CEO Matt Garman About AWS’s Past and Future** — Stratechery
-  > An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.
-  https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/
+- **Zoox co-founder’s newest project is a shape-shifting delivery robot** — TechCrunch
+  > Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery f
+  https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+
+- **SpaceX is building a 64-foot wall around its data center. Will it stop complaints?** — TechCrunch
+  > SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix 
+  https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+
+- **Anthropic co-founder Tom Brown is giving kids a piece of the AI boom** — TechCrunch
+  > Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
+  https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
 
 - **SpaceX-inspired heat pump startup raises $320M to cool data centers** — TechCrunch
-  > Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.
+  > Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% 
   https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
 
 - **Sex, drugs, and security clearances: The trouble with nationalizing AI** — TechCrunch
@@ -640,16 +668,8 @@
   https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/
 
 - **Nvidia’s stock gives back its Huang bump entirely** — TechCrunch
-  > Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually 
+  > Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtua
   https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
-
-- **It shouldn’t be this easy to launch an online smear campaign** — TechCrunch
-  > The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so e
-  https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
-
-- **Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims** — TechCrunch
-  > The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to
-  https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/
 
 
 ## 学术/AI 研究（84 条）
@@ -663,84 +683,71 @@
 - **Understanding and Harnessing Latent Knowledge in Large Foundation Models** — 🔬 HF Papers
   https://huggingface.co/papers/2612.17246
 
+- **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** — 🔬 HF Papers
+  https://huggingface.co/papers/2612.15631
+
 - **PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent** — 🔬 HF Papers
   https://huggingface.co/papers/2612.17172
 
-- **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** — 🔬 HF Papers
-  https://huggingface.co/papers/2612.15631
+- **StruC: Structured SVG Generation via Contour Latent Flow** — 🔬 HF Papers
+  https://huggingface.co/papers/2612.15910
+
+- **Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast** — 🔬 HF Papers
+  https://huggingface.co/papers/2612.15464
 
 - **MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos** — 🔬 HF Papers
   https://huggingface.co/papers/2612.16918
 
-- **JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models** — 🔬 HF Papers
-  https://huggingface.co/papers/2612.16321
+- **Code as Pixels: Language Model Programs for Better Image Diffusion** — 🔬 HF Papers
+  https://huggingface.co/papers/2612.17346
 
 - **Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement** — 🔬 HF Papers
   https://huggingface.co/papers/2612.15230
 
+- **JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models** — 🔬 HF Papers
+  https://huggingface.co/papers/2612.16321
+
 - **Can Coding Agents Build Search Engines?** — 🔬 HF Papers
   https://huggingface.co/papers/2612.16984
 
-- **Code as Pixels: Language Model Programs for Better Image Diffusion** — 🔬 HF Papers
-  https://huggingface.co/papers/2612.17346
+- **On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17319
 
-- **MobileRUA: An Agent Framework for Household Mobile Manipulation** — 🔬 HF Papers
-  https://huggingface.co/papers/2612.14377
+- **Random Splits Overstate Knowledge Tracing** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17303
 
-- **Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval** — 🔬 HF Papers
-  https://huggingface.co/papers/2612.17335
+- **PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17260
 
-- **$f$-Differential Privacy Auditing without Distributional Assumptions** — 🔬 arXiv-LG
-  > arXiv:2612.15603v1 Announce Type: new Abstract: Empirical auditing of differential privacy guarantees is commonly carrie
-  https://arxiv.org/abs/2612.15603
+- **Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17256
 
-- **SafeDecontam: Risk-Controlled Benchmark Decontamination** — 🔬 arXiv-LG
-  > arXiv:2612.15610v1 Announce Type: new Abstract: Benchmark corpus filtering requires an explicit operating point: permiss
-  https://arxiv.org/abs/2612.15610
+- **Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17247
 
-- **Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages** — 🔬 arXiv-LG
-  > arXiv:2612.15628v1 Announce Type: new Abstract: Reading a model's chain-of-thought (CoT) is a promising way to oversee a
-  https://arxiv.org/abs/2612.15628
+- **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17228
 
-- **When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers** — 🔬 arXiv-LG
-  > arXiv:2612.15632v1 Announce Type: new Abstract: Systematic reasoning requires chaining learned atomic operations far bey
-  https://arxiv.org/abs/2612.15632
+- **The Vase Test: When Honest Work Fails the Check in Robot-Use Agents** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17223
 
-- **Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training** — 🔬 arXiv-LG
-  > arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never rep
-  https://arxiv.org/abs/2612.15723
+- **Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models** — 🔬 arXiv-LG
+  https://arxiv.org/abs/2612.17203
 
-- **Unsupervised Compositional Generalization with Linear Additive Energy Models** — 🔬 arXiv-LG
-  > arXiv:2612.15750v1 Announce Type: new Abstract: Can a model learn to recombine k latent binary attributes when neither t
-  https://arxiv.org/abs/2612.15750
+- **How AI Agents Refactor, and How We Perceive It** — 🔬 arXiv-SE
+  https://arxiv.org/abs/2612.17282
 
-- **Inter-domain Inference for Gaussian Process Variational Autoencoders** — 🔬 arXiv-LG
-  > arXiv:2612.15755v1 Announce Type: new Abstract: Gaussian Process Variational Autoencoders (GPVAEs) effectively model sam
-  https://arxiv.org/abs/2612.15755
-
-- **Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning** — 🔬 arXiv-LG
-  > arXiv:2612.15778v1 Announce Type: new Abstract: The monograph is devoted to mathematical models of iterative learning - 
-  https://arxiv.org/abs/2612.15778
-
-- **Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market** — 🔬 arXiv-SE
-  > arXiv:2612.15607v1 Announce Type: new Abstract: Coding agents driven by large language models (LLMs) sharply reduce the 
-  https://arxiv.org/abs/2612.15607
-
-- **Rethinking Mutation Testing When the Natural Language Specification Is the Program** — 🔬 arXiv-SE
-  > arXiv:2612.16085v1 Announce Type: new Abstract: In AI-assisted software development, developers increasingly write, revi
-  https://arxiv.org/abs/2612.16085
-
-- **UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding** — 🔬 arXiv-SE
-  > arXiv:2612.16094v1 Announce Type: new Abstract: Evaluating agentic software engineering requires measuring how engineers
-  https://arxiv.org/abs/2612.16094
-
-- **NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning** — 🔬 arXiv-SE
-  > arXiv:2612.16696v1 Announce Type: new Abstract: Software systems are often described by several models, kept in differen
-  https://arxiv.org/abs/2612.16696
+- **Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation** — 🔬 arXiv-SE
+  https://arxiv.org/abs/2612.17115
 
 - **Software Process Meta Models: An Extended Analysis on Relevance and Tool Support** — 🔬 arXiv-SE
-  > arXiv:2612.16819v1 Announce Type: new Abstract: Software process meta models are means to model, organize, and document 
   https://arxiv.org/abs/2612.16819
+
+- **NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning** — 🔬 arXiv-SE
+  https://arxiv.org/abs/2612.16696
+
+- **UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding** — 🔬 arXiv-SE
+  https://arxiv.org/abs/2612.16094
 
 - **Multifunctional Secure Electromagnetic Processing in Dynamic Scattering Array Systems** — 🔬 arXiv-ET
   https://arxiv.org/abs/2612.17182
@@ -920,7 +927,11 @@
   https://arxiv.org/abs/2612.13725
 
 
-## 科技产品（47 条）
+## 科技产品（49 条）
+
+- **如何看待可穿戴设备给出的健康建议？** — 少数派
+  > 自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单
+  https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices
 
 - **派早报：小米推出多款新品等** — 少数派
   > 大上科技发布彩色墨水屏手机投屏器 Link2C 等。
@@ -934,49 +945,53 @@
   > 在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...
   https://sspai.com/post/120244
 
-- **2026 EDGE AWARDS年度十大科技人物重磅揭晓** — 钛媒体
-  > EDGE AWARDS年度十大科技人物致敬三类贡献者：把前沿研究推向产业界的科学家，以技术与产品定义新品类的创业者，以及在大型组织中主导技术落地与产业转化的管理者。
-  https://www.tmtpost.com/8237518.html
+- **Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent** — Hacker News [180 pts]
+  https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
 
-- **DeepSeek weighs $250B IPO, filing by February** — Hacker News [310 pts]
-  https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+- **What are your favorite niche books?** — Hacker News [16 pts]
+  https://news.ycombinator.com/item?id=50865757
 
-- **汇丰香港 App 鸿蒙版上架华为应用市场** — IT之家
-  > IT之家 12 月 11 日消息，据IT之家小伙伴反馈，汇丰香港 App 鸿蒙版上架华为应用市场，名称为“香港汇丰流动理财应用程序尝鲜版”。应用介绍称，香港汇丰流动理财应用程序尝鲜版（汇丰香港 App）为汇丰客户而设，让您便捷、安全地随时随
-  https://www.ithome.com/1/040/768.htm
+- **Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon** — Hacker News [4 pts]
+  https://github.com/dadanobel/ptolemy
 
-- **高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等** — IT之家
-  > IT之家 12 月 11 日消息，中国在线教育公司高途今日发布网络安全事件声明，公司部分业务系统发生网络安全事件。初步调查显示，未经授权的第三方获取了大量数据，可能包括用户手机号、自选昵称、课程及订单信息。IT之家从声明获悉，该公司于 12
-  https://www.ithome.com/1/040/767.htm
+- **FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录** — IT之家
+  > IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（
+  https://www.ithome.com/1/041/053.htm
 
-- **899 元铭瑄 MS-eSport B850M PRO WIFI6E 主板开售：10+2+1 相 55A 供电，三 M.2** — IT之家
-  > IT之家 12 月 11 日消息，铭瑄 MS-eSport B850M PRO WIFI6E「大天王星」主板已正式开售，京东售价为 899 元，学生 879 元。京东铭瑄 MS-eSport B850M PRO WIFI6E 大天王星主板支
-  https://www.ithome.com/1/040/760.htm
+- **AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元** — IT之家
+  > IT之家 12 月 12 日消息，AYANEO Controller FLEX 拉伸手柄今晚正式发布，提供曜石黑、冰魄白两种配色，定价 599 元，首发价 399 元。据介绍，作为 AYANEO 首款专业级拉伸手柄，Controller F
+  https://www.ithome.com/1/041/051.htm
+
+- **消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估** — IT之家
+  > IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 15000mAh± 已启动量产可行性评估。据其透露，春节前预计有四家推出 6 台万级大电池，其中性能最
+  https://www.ithome.com/1/041/047.htm
+
+- **消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40% ** — IT之家
+  > IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 &nbsp;将带来改善：开启防窥后，亮度比上代提高 40%。IT之家注意到，消息源 Lanzuk 此前爆料称三星 Ga
+  https://www.ithome.com/1/041/042.htm
 
 - **5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大** — 爱范儿
   > 「标准版 Pro」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
   https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign
 
-- **koala73/worldmonitor/stargazers** — GitHub [TypeScript · ⭐673]
+- **Zetdva** — Product Hunt
+  > &lt;p&gt; Heart rate zones on the iPhone Lock Screen, no watch needed &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.produ
+  https://www.producthunt.com/products/zetdva
+
+- **PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers** — GitHub [Lua · ⭐108]
+  https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers
+
+- **koala73/worldmonitor/stargazers** — GitHub [TypeScript · ⭐608]
   > Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping ch
   https://github.com/koala73/worldmonitor/stargazers
 
-- **PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers** — GitHub [Lua · ⭐12]
-  https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers
+- **[推广] [自荐] LuckHub 余位雷达：中国区 Apple 官翻按内存/硬盘精准筛现货 + 深圳公租房/7 地招录/Global Entry 144 机场实时查** — V2EX
+  > 起因挺简单：前阵子想蹲一台大内存的国行 Apple 官翻（Mac mini M4 24+512 / MBP 32+1T 这种电商没现货、官翻比全新省约 15% 能省 ¥1,500~¥5,000+ 的定制配置），发现苹果中国官网翻新页不能直接
+  https://www.v2ex.com/t/1264188#reply0
 
-- **如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？** — 掘金
-  https://juejin.cn/post/7716753843430326315
-
-- **我笔记本的 RTX 4070 解锁后，性能翻倍了！** — 掘金
-  https://juejin.cn/post/7717120272349265946
-
-- **[分享发现] 发现一个打开就能玩的网页游戏站：60+ 款免费游戏，还能拉朋友联机** — V2EX
-  > 简体中文主站（星入幻境） https://www.xrhshui.com/zh/ 英文主站（XEROSH） https://www.xrhshui.com/ 想找个打开浏览器就能随手玩一局的网站？分享一下我做的 星入幻境（XEROSH）。这
-  https://www.v2ex.com/t/1264023#reply0
-
-- **[程序员] 有什么办法可以搞到便宜的 mac 和 windows 证书吗？** — V2EX
-  > 做了一个桌面端软件，，但是发现证书好贵，苹果 99 美金一年，windows cv 证书至少 1200 一年，总共差不多要 2000 元了。 求教🙏有什么便宜的办法吗？
-  https://www.v2ex.com/t/1264014#reply10
+- **[钓鱼] 做了款在手机上模拟调漂的 App：调钓** — V2EX
+  > 起因 平时在外钓鱼的时候，最头痛的就是调漂，特别是没有口的时候，就开始怀疑是不是调漂有问题，怀疑漂调得是不是太钝了，铅坠是不是过底了，我相信大家都有这样的烦恼。 有时候都想过买个调漂桶自己实际测试一下到底调 4 钓 2 时铅坠和钩子在水底到
+  https://www.v2ex.com/t/1264185#reply0
 
 - **寒冷的天气有助于缓解忧郁症** — Solidot
   > 最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，
@@ -990,13 +1005,25 @@
   > 加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。公民实验室的分析认为，手机遭到了 Paragon 公司间谍软件的入侵。从 202
   https://www.solidot.org/story?sid=86142
 
+- **Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力** — 小众软件
+  > Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn 这是一个 .pmd 文件，它本身就是一个 UTF-
+  https://www.appinn.com/portable-markdown/
+
+- **本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区** — 小众软件
+  > 本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《碧海黑帆 / Skull and Bones Deluxe Edition》；手机端可领取《Horn》。 注意：碧海黑帆锁区，Horn 的 iOS 版本锁区。 《碧海黑帆 / Sku
+  https://www.appinn.com/eggs-261211/
+
 - **iDroid：在安卓手机上打开 App，就是 iOS** — 小众软件
   > 是的，你没看错。就是在安卓手机上运行 iPhone 的操作系统 iOS，以 App 的形式。 不过，有同学问了：有什么用？好像，也没什么用。 iDroid 是一款十分有趣的开源 Android 应用，它可以直接在安卓手机上运行 iOS 27
   https://www.appinn.com/idroid-run/
 
-- **撑起互联网的人** — 小众软件
-  > 40 亿部手机，如何读取时区？ 现如今40 亿部手机都使用同一份文件规范读取时区。 那么，谁在维护这份文件？ 以下内容来自 Data Drop，青小蛙制作了一份中文版本： 原文：https://sheets.works/data-viz/h
-  https://www.appinn.com/holding-up-the-internet/
+- **流亡九年获特赦 加泰独派领袖普伊格德蒙特返西班牙** — 联合早报(国际)
+  > 2017年领导加泰罗尼亚独立运动失败的普伊格德蒙特，在流亡九年后返回西班牙。随着马德里右翼政府逐步成型，他正寻求重振当地的分离主义运动。 路透社报道，普伊格德蒙特（Carles Puigdemont）星期六（12月12日）乘包机从布鲁塞尔抵
+  https://www.zaobao.com.sg/news/world/story20261212-10145589
+
+- **乌青年将基辅防空战搬上电脑荧幕** — 联合早报(国际)
+  > 在家乡基辅经历了俄罗斯的大量毁灭性轰炸后，一名乌克兰游戏开发者萌生了一个念头：将这座城市复杂的防空网络制作成电脑游戏，并配备乌克兰首都的三维渲染画面。 路透社报道，29岁的亚历山大·别尔季舍夫（Oleksandr Berdyshev）计划在
+  https://www.zaobao.com.sg/news/world/story20261212-10145044
 
 - **苹果财报即将公布，围绕iPhone新机型的线索最值得关注** — 华尔街日报
   > 图片来源：CFOTO/NURPHOTO/ZUMA PRESS
@@ -1018,13 +1045,21 @@
   > From a disastrous job interview to building service architecture for spacecraft.
   https://read.thecoder.cafe/p/services-in-space
 
+- **《Checks and Balance》时事通讯：部分人享有Medicare** — 经济学人
+  > Checks and Balance newsletter: Medicare for Some
+  https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some
+
+- **普京的战争蔓延至基辅街头** — 经济学人
+  > Putin’s war moves to Kyiv’s streets
+  https://www.economist.com/europe/2026/12/11/putins-war-moves-to-kyivs-streets
+
+- **2026-12-11 The World this Week - 《封面故事》通讯：普京的战争如何摧毁俄罗斯** — 经济学人
+  > Cover Story newsletter: How Putin’s war is wrecking Russia
+  https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
+
 - **鼓楼通讯：太空军备竞赛** — 经济学人
   > Drum Tower newsletter: An arms race in space
   https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space
-
-- **与唐纳德·特朗普达成协议能拯救加拿大汽车制造商吗？** — 经济学人
-  > Can a deal with Donald Trump save Canada’s carmakers?
-  https://www.economist.com/the-americas/2026/12/10/can-a-deal-with-donald-trump-save-canadas-carmakers
 
 - **2026-12-10 Hacker News Top Stories** — SuperTechFans
   > 2026-12-10 Hacker News Top Stories # Google 的 Nano Banana 3 支持点选物体、把平面图拆成背景与文字等图层，原生输出 1K 或 2K，并可放大至 8K。 Thomas Fazi 援引流
@@ -1038,99 +1073,67 @@
   > 封面图拍摄于周六去良渚遗址公园赏秋，看树看蓝天，非常不错，带上了我的大疆 Pocket 4P非常好用，我喜欢上了这个小玩具了，比大相机和手机拍照视频方便太多了，杭州的秋天真不错。 记录每周看到的接地气的潮流技术，筛选后发布于此，觉得不错可关
   https://weekly.tw93.fun/posts/291/
 
-- **The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off** — The Verge
-  > If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit ol
-  https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale
+- **Why the SpaceX-Tesla merger fell apart** — The Verge
+  > Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal
+  https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 
-- **Marvel’s Wolverine for PS5 is half off for the next several hours** — The Verge
-  > Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the 
-  https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale
+- **The best microSD Express card for the Switch 2 is the cheapest one you can find** — The Verge
+  > Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically i
+  https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
 
-- **Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue** — The Verge
-  > I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if th
-  https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam
+- **Matic is making a robot with arms** — The Verge
+  > The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social 
+  https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
 
-- **The minimalist phones are starting to figure it out** — The Verge
-  > For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I
-  https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
+- **Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy** — The Verge
+  > Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was
+  https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy
 
-- **Android Auto’s big redesign is starting to roll out** — The Verge
-  > The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, 
-  https://www.theverge.com/tech/1054724/android-auto-redesign-beta
+- **‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion** — Wired
+  > Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new stu
+  https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/
 
-- **Everything looks like GTA VI now** — The Verge
-  > Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in 
-  https://www.theverge.com/entertainment/1054067/gta-6-real-world
+- **Cozy Earth Cuddle Blanket Sale: Save 25 Percent** — Wired
+  > Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black F
+  https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/
 
-- **Meta’s Muse Charm is a little too cute** — The Verge
-  > The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you 
-  https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
+- **Adorama Camera Coupon Codes & Promo Codes: December 2026** — Wired
+  > Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama p
+  https://www.wired.com/story/adorama-promo-code/
 
-- **The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies** — Wired
-  > The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-d
-  https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/
+- **Staples Promo Codes 40% Off in December 2026** — Wired
+  > Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount 
+  https://www.wired.com/story/staples-promo-codes/
 
-- **This Chinese ‘Copycat’ EV Is Banned From Europe** — Wired
-  > Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.
-  https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/
-
-- **Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back** — Wired
-  > A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a diff
-  https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/
-
-- **Birdfy Discount Codes: 15% Off Sitewide** — Wired
-  > Use these verified Birdfy discount codes to score up to 40% off smart feeders, camera kits, and accessories.
-  https://www.wired.com/story/birdfy-discount-code/
-
-- **Priceline Promo Codes & Coupons: 10% Off December 2026** — Wired
-  > Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals f
-  https://www.wired.com/story/priceline-promo-code/
-
-- **Hotels.com Coupon Codes: 50% Off for December 2026** — Wired
-  > Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card disco
-  https://www.wired.com/story/hotels-com-coupon/
+- **Sportsman's Warehouse Promo Code: Save in December 2026** — Wired
+  > Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maxi
+  https://www.wired.com/story/sportsmans-warehouse-promo-code/
 
 - **Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd** — Stratechery
   > The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes 
   https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/
 
-- **StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4** — TechCrunch
-  > On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.
-  https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
-
-- **Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman** — TechCrunch
-  > This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in
-  https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
+- **Threads gets its own version of Instagram’s ‘Close Friends’** — TechCrunch
+  > Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
+  https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/
 
 - **Capabilities &amp; benchmarks** — Epoch AI
   https://epoch.ai/topics/capabilities
 
 
-## 互联网 / 商业（17 条）
+## 互联网 / 商业（18 条）
 
-- **全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报** — 钛媒体
-  > 橘朵携手明星化妆师金鹤龙共创「灵巧」彩妆系列；欧莱雅“一代耀一代”科技女生赋能计划全年成果亮相科学之夜。
-  https://www.tmtpost.com/8237589.html
+- **腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台** — 钛媒体
+  > 字节接流量，腾讯挖存量。
+  https://www.tmtpost.com/8237989.html
 
-- **山姆美团阿里，猛攻前置仓** — 钛媒体
-  > 前置仓为何成了商业巨头争抢的香饽饽？‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍
-  https://www.tmtpost.com/8237375.html
+- **34万元甩卖55%股权，美锦能源断臂止损，煤焦化持续失血，氢能仍未盈利，第二曲线何时跑通？** — 钛媒体
+  > 曾经豪掷重金押注氢能，如今低价转让亏损资产，美锦能源的转型故事走到了哪一步？
+  https://www.tmtpost.com/8238169.html
 
-- **回款1亿才付钱：*ST明德2850万买下一笔2.65亿旧账的追偿权** — 钛媒体
-  > 明德生物拟收购新疆明德剩余49%股权，交易付款与应收账款回收挂钩。
-  https://www.tmtpost.com/8237281.html
-
-- **腾讯游戏告别“洋枪队”** — 钛媒体
-  > 走不出战术竞技的“功劳簿”。
-  https://www.tmtpost.com/8237296.html
-
-- **福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成** — IT之家
-  > IT之家 12 月 11 日消息，福特汽车确认其全新中型皮卡命名为“前线”（Frontline），计划于 2027 年上市。这款皮卡定位低于 Ranger，主要面向全球商用及工作用车市场。它主打实用、耐用和低成本，福特希望借此应对中国车企在
-  https://www.ithome.com/1/040/780.htm
-
-- **腾讯云通报 HashiCorp 安全事件：Terraform Provider不受影响，但客户需立即轮换HCP Terraform凭据** — IT之家
-  > IT之家 12 月 11 日消息，腾讯云今日发布安全通告，就 HashiCorp 安全事件（HCSEC-2026-64）的影响作出说明。腾讯云表示，其官方维护的 Terraform Provider 不受本次事件直接影响，但使用 HCP T
-  https://www.ithome.com/1/040/766.htm
+- **当字节开始为故事下注** — 钛媒体
+  > 当拍戏的门槛越来越低，另一些成本正在浮出水面。
+  https://www.tmtpost.com/8238009.html
 
 - **把六个座位换成六个气缸，宝马 M240i 才是「理想的家」** — 爱范儿
   > 汽车市场也需要一台「理光 GR」。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
@@ -1144,16 +1147,9 @@
   > 技术之外，智己也在研究怎么做好一辆家用车#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
   https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign
 
-- **3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元** — 爱范儿
-  > 不像 AMG，却又很 AMG。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
-  https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign
-
-- **快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？** — 爱范儿
-  > 如何选择和使用技术，本身就是一种品味#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
-  https://www.ifanr.com/1700155?utm_source=rss&utm_medium=rss&utm_campaign
-
-- **用 Java 探索微信防撤回思路** — 掘金
-  https://juejin.cn/post/7717128076677496874
+- **腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起** — 小众软件
+  > 腾讯云开启了 12.12 秒杀狂欢活动，价格给力，.xyz 域名免费、轻量应用服务器 58 元/年起。部分产品需要蹲点抢购，大多数可以直接购买。 活动地址 腾讯云 12.12 秒杀狂欢 应该有返利，链接来自腾讯云后台生成 截止 2026年1
+  https://www.appinn.com/tencent-cloud-261212/
 
 - **EMNLP 2026 | 美团技术团队学术论文精选** — 美团技术
   > 2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。
@@ -1163,94 +1159,52 @@
   > 美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。
   https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html
 
-- ** 印尼新发现价值超2000亿美元稀土，产业化还有多远 ** — 虎嗅
-  > 本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心摘要：印尼正在加快稀土布局，但是从宣布天量储量到成功产业化之间可能还隔着十万八千里。→这是《环球零碳》的第2238篇原创东南亚最大经济体印尼，近日披露重大矿产发现。当地时间
-  https://www.huxiu.com/article/4912900.html?f=rss
+- ** 为爱豆挥金如土的人，半夜都在偷偷抢“剩菜” ** — 虎嗅
+  > 本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室只花40元，能在一线城市的五星级酒店自助餐厅吃到什么？答案是：一盒刚出炉的惠灵顿牛排、烤大虾、三块提拉米苏，外加一大份意面。唯一的条件是，你必须在餐厅晚上打烊前的半小时到场，像特工接头一样
+  https://www.huxiu.com/article/4913041.html?f=rss
+
+- ** 深拆女子运动员近5年收入榜单：增长越亮眼，偏科越难掩 ** — 虎嗅
+  > 本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《深拆女子运动员近5年收入榜单：增长越亮眼，偏科越难掩｜读报告》体育商业媒体Sportico近期公布2026年收入最高的女运动员榜单，22岁的科科·高芙连续第四年坐在收入榜榜首。20
+  https://www.huxiu.com/article/4913033.html?f=rss
+
+- ** 合同负债少 59 亿，茅台现金却翻倍了 ** — 虎嗅
+  > 本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣，原文标题：《合同负债少 59 亿，茅台现金却翻倍了》12月11日，贵州茅台公告2026年中期权益分派：以总股本约12.5亿股为基数，每股派发现金红利25.60元（含税），合计32
+  https://www.huxiu.com/article/4913031.html?f=rss
+
+- ** 金融强国的利益之辩——全球化综合化何以破局？ ** — 虎嗅
+  > 本文来自微信公众号： 青黎台 ，作者：虞山钧清，原文标题：《金融强国的利益之辩——全球化综合化何以破局？》金融强国的利益之辩——全球化综合化何以破局？引金融强国，当为谁谋利中国金融业发展至今日，有一件事情颇费思量。经过数十年改革开放，我们建
+  https://www.huxiu.com/article/4913025.html?f=rss
+
+- ** Costco：降价抢份额，零售“蜗牛” 又赢了 ** — 虎嗅
+  > 本文来自微信公众号： 海豚研究 ，作者：海豚君，原文标题：《Costco：降价抢份额，零售 “蜗牛” 又赢了！》全球折扣零售王者—Costco 12月10日美股盘后，发布了截至11月22日的2027财年1季度财报（12周）。整体来看，业绩依
+  https://www.huxiu.com/article/4913027.html?f=rss
+
+- ** 谷爱凌和部分舆论，都病了 ** — 虎嗅
+  > 本文来自微信公众号： 独立思考 ，作者：潘大叔1、梁杰财遇害事件，谷爱凌翻车了。我从来不是很喜欢谷爱凌这个人，当然也谈不上有多反感她。2、这次事件中，谷爱凌的应对肯定是有她自己问题的，但是也算不上原则问题。我觉得主要是四个问题：其一是她发声
+  https://www.huxiu.com/article/4913026.html?f=rss
+
+- ** 地位大变，楼市有戏了？ ** — 虎嗅
+  > 本文来自微信公众号： 叶檀财经 ，作者：叶檀财经团队无论你对世界抱有什么期待，世界都不会如你所愿；而幸运的是，无论世界对你有什么期待，你也无须如它所愿——大卫·怀特。第一次听到这句话，是因为2024年爆火的韩国综艺节目——《思想验证区域》的
+  https://www.huxiu.com/article/4913024.html?f=rss
+
+- **浙江一高校老师要求学生“发自愿捐赠器官截图复活考试资格”** — 联合早报
+  > 中国浙江省一所高校老师被指以考核压力，要求“犯错学生自愿附上捐赠器官截图以复活考试资格”。校方回应称已设专项组核实此事，并依规依据对该老师作出相应处理。综合海峡都市报和经视直播报道，有网民发帖称，涉事老师来自浙江工商大学杭州商学院。网民发布
+  https://www.zaobao.com.sg/news/china/story20261212-10144461
 
 - **波音新帅能否带领公司成功逆袭？** — 华尔街日报
   > 波音公司第二财季亏损超过预期。 图片来源：jason redmond/Agence France-Presse/Getty Images
   https://cn.wsj.com/amp/articles/boeings-new-pilot-has-the-turnaround-job-of-the-decade-b7aa2760
 
-- **明日活动&直播 |《读书》思想会：当知识唾手可得，教育还剩什么？** — 三联生活
-  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E6%98%8E%E6%97%A5%E6%B4%BB%E5%8A%A8%26%E7%9B%B4%E6%92%AD%20%7C%E3%80%8A%E8%AF%BB%E4%B9%A6%E3%80%8B%E6%80%9D%E6%83%B3%E4%BC%9A%EF%BC%9A%E5%BD%93%E7%9F%A5%E8%AF%86%E5%94%BE%E6%89%8B%E5%8F%AF%E5%BE%97%EF%BC%8C%E6%95%99%E8%82%B2%E8%BF%98%E5%89%A9%E4%BB%80%E4%B9%88%EF%BC%9F
 
-
-## 财经 / 宏观（14 条）
-
-- **年轻人的闲置经济学：一场2万亿的消费转向** — 钛媒体
-  > 聪明消费，算的是行情账、捡漏账、回血账、情绪账。
-  https://www.tmtpost.com/8237091.html
-
-- **我国牵头，全球首个法定数字货币 ISO 国际标准发布** — IT之家
-  > IT之家 12 月 11 日消息，据中国人民银行消息，由我国牵头制定的全球首个法定数字货币 ISO 国际标准 ——《数字货币硬件钱包安全参考模型》（ISO 13133:2026）已获国际标准化组织（ISO）批准发布。据介绍，该标准明确了法定
-  https://www.ithome.com/1/040/763.htm
-
-- **调查：在欧中企称欧盟营商环境连续七年恶化** — 联合早报
-  > 一项最新调查显示，在欧盟经营的中国企业认为，欧盟营商环境已连续七年恶化，市场准入障碍增多，企业经营压力随之加大。据路透社报道，欧盟中国商会星期五（12月11日）公布这项由咨询公司罗兰贝格进行的调查，涵盖约300家中国企业和机构。受访企业将欧
-  https://www.zaobao.com.sg/news/china/story20261211-10142404
-
-- **英伟达或因涉台晶片出口违规受罚 台经济部正向公司了解情况** — 联合早报
-  > （台北综合讯）美国晶片巨企英伟达称，公司或因部分涉台晶片出口违规受罚。台湾经济部回应说，正向英伟达了解情况。 综合法新社和彭博社报道，英伟达星期三（12月9日）在第三季财报中称，公司正审查“涉及单一客户的特定对台受管制产品出货，确保符合美国
-  https://www.zaobao.com.sg/news/china/story20261211-10140877
-
-- **中国要求政策靠前发力 保持明年经济平稳运行** — 联合早报
-  > 中国国务院星期五（12月11日）召开会议，要求有关部门强化大局意识，推动政策靠前发力，保持明年经济平稳运行。据新华社报道，中国国务院总理李强当天主持召开国务院常务会议，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试
-  https://www.zaobao.com.sg/news/china/story20261211-10142124
-
-- **美联储加息后香港多家银行调高利率 或影响楼市复苏** — 联合早报
-  > 美国联邦储备局宣布加息25个基点后，香港多家银行相继调高最优惠贷款利率12.5个基点，为三年多来首度加息。有房地产业界人士担忧，加息可能让部分潜在买家暂缓进场，为香港楼市复苏增添变数。不过，香港金融管理局认为，香港经济增长势头强劲，有望抵消
-  https://www.zaobao.com.sg/news/china/story20261211-10136407
-
-- **新东方公布疲弱财报后股价大跌** — 华尔街日报
-  > Tracy Qu 2024年8月1日15:31 CST 获取更多RSS：https://feedx.net https://feedx.run
-  https://cn.wsj.com/amp/articles/%E6%96%B0%E4%B8%9C%E6%96%B9%E5%85%AC%E5%B8%83%E7%96%B2%E5%BC%B1%E8%B4%A2%E6%8A%A5%E5%90%8E%E8%82%A1%E4%BB%B7%E5%A4%A7%E8%B7%8C-561840f2
-
-- **9月降息对美联储来说是政治上的“两难”** — 华尔街日报
-  > Nick Timiraos 2024年8月1日12:08 CST 美联储主席鲍威尔在美联储议息会议后召开的新闻发布会上说，利率目前将保持稳定，但降息“最快可能在9月份的下次会议上提出”。封面图片来源：Al Drago/Bloomberg
-  https://cn.wsj.com/amp/articles/9%E6%9C%88%E9%99%8D%E6%81%AF%E5%AF%B9%E7%BE%8E%E8%81%94%E5%82%A8%E6%9D%A5%E8%AF%B4%E6%98%AF%E6%94%BF%E6%B2%BB%E4%B8%8A%E7%9A%84-%E4%B8%A4%E9%9A%BE-d44c9e50
-
-- **美国国防部与企业竞相储备物资，争夺国内工厂产能** — 财富中文
-  > 美国国防部长皮特·赫格塞思，摄于今年10月。美国国防部和民用制造商均依赖美国的工业基础，吸引私人资本投资新增国防产能，正是美国扩大工业基础的方式之一。图片来源：Al Drago—Bloomberg/Getty Images 美国制造企业正从
-  https://www.fortunechina.com/shangye/c/2026-12/11/content_478721.htm
-
-- **黄金在过去五轮美联储加息周期涨了四轮，投资者忽略了什么？** — 财富中文
-  > 2026年10月20日，新加坡，贵金属存储库The Reserve金库内Silver Bullion Pte Ltd. 持有的金条。图片来源：Edwin Koo/Bloomberg via Getty Images 投资者认为12月美联储再
-  https://www.fortunechina.com/shangye/c/2026-12/10/content_478705.htm
-
-- **刚性成本上涨，美国家庭今年圣诞节开支压力大增** — 财富中文
-  > 图片来源：Getty Images 对美国民众而言，尽管通胀压力未消，但只要感恩节预算没有超支，今年的圣诞节或许仍能创造奇迹。 据Affinity联邦信用合作社（Affinity Federal Credit Union）发布的第三份年度节
-  https://www.fortunechina.com/shangye/c/2026-12/09/content_478681.htm
-
-- **《经济学人》Pro 新闻简报：中国会拿下所有制造业吗？** — 经济学人
-  > The Economist Pro newsletter: Will China take all manufacturing?
-  https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing
-
-- **巴西承诺进一步削减开支，投资者希望削减幅度更大** — 经济学人
-  > Brazil promises new cuts. Investors want a lot more
-  https://www.economist.com/the-americas/2026/12/10/brazil-promises-new-cuts-investors-want-a-lot-more
-
-- **策引 2026 年度盘点：当市场冲高回落，规则守住了什么？** — 构建我的被动收入
-  > 截至 11 月 20 日，40 个官方模拟组合有 16 个上涨、24 个下跌。用相同的峰谷日期，对照 A股、美股和加密资产的净值与价格，再看每月投入一笔的不同结果。
-  https://www.bmpi.dev/money/myinvestpilot/2026_review/
-
-
-## 社会 / 文化（13 条）
+## 社会 / 文化（12 条）
 
 - **本周看什么 | 最近值得一看的 11 部作品** — 少数派
   > ☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...
   https://sspai.com/post/120420
 
-- **城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋** — 少数派
-  > 文章代表作者个人观点 ...
-  https://sspai.com/post/120073
-
-- **特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐** — IT之家
-  > IT之家 12 月 11 日消息，据特斯拉 Robotaxi 官方 X 账号，Cybercab 无人驾驶出租车于当地时间 12 月 10 日 11 时在美国佛罗里达州迈阿密上线，为该车型第三座运营城市，也是首个得州以外城市。据官方账号及早期
-  https://www.ithome.com/1/040/779.htm
-
-- **[分享创造] 给之前做的「12 分钟说出 100 位名人」小游戏补了男性版和 500+ 答案复盘库，顺便聊聊实测里大家最容易卡壳的盲区** — V2EX
-  > 之前在站里分享过一个 12 分钟限时说出 100 位知名女性的小游戏，最近看大家的实测和反馈，发现一个挺有意思的现象： 前 3 分钟靠女演员、歌手基本能一口气敲出 30 个左右； 到 45–60 个的时候几乎所有人都会突然断片； 复盘发现，
-  https://www.v2ex.com/t/1264019#reply0
+- **漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映** — IT之家
+  > IT之家 12 月 12 日消息，漫威影业今日宣布《复仇者联盟 5》预售票房破 2 亿，中国内地将于 12 月 16 日全球领先上映。《复仇者联盟 5》电影票预售于 12 月 4 日正式开启，影片将讲述多元宇宙的故事，会链接 X 战警、神奇
+  https://www.ithome.com/1/041/041.htm
 
 - **旅行者 1 号恢复发送工程数据** — Solidot
   > 12 月 8 日 NASA 旅行者 1 号探测器恢复向地球传回工程数据。该探测器于 11 月 14 日意外停止传输数据，但仍持续发射无法解读的载波信号。这次恢复传回的工程数据/遥测数据能反映探测器当前的运行状态和健康状况。在任务团队对飞行数
@@ -1264,12 +1218,17 @@
   > 还记得中国制霸么？ 这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。 风格是这样的： 前几天，开发者 @IdealistYu 同学在发现频道推荐了自己的作品，灵感来自中国制霸，但走写
   https://www.appinn.com/china-ex-city/
 
+- **哈尔滨通报宰销濒死猪肉事件 涉事企业负责人被控制** — 联合早报
+  > 中国黑龙江省哈尔滨市官方通报，当地有一家企业涉及宰销濒死猪肉，经查后企业负责人已被控制。哈尔滨市联合调查组星期六（12月12日）在市政府官网通报，媒体星期五（12月11日）报道了该市有关企业宰销濒死猪肉问题后，哈尔滨市立即召开专题会议，成立
+  https://www.zaobao.com.sg/news/china/story20261212-10144337
+
+- **上月才卸任江西省委常委 卢小青被查** — 联合早报
+  > 中国官方星期六（12月12日）通报，上月才卸任中共江西省委常委的卢小青被查。据中共中央纪委国家监委网站星期六消息，卢小青涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。公开信息显示，卢小青今年58岁，她曾任江中制药集团的党委
+  https://www.zaobao.com.sg/news/china/story20261212-10144892
+
 - **他们用脑机接口把鸽子变成了“无人机”，还跑起了航拍商单** — MIT科技评论
   > 从古代的飞鸽传书，到战争年代的军事通信，凭借出色的导航能力和归巢本能，鸽子为人类送了上千年的信。如今，一家俄罗斯科技公司又给鸽子找了个新工作：航拍。11 月 25 日，俄罗斯神经科技公司 Neiry 宣布启动生物无人机（Biodrone）的
   https://www.mittrchina.com/news/detail/17340
-
-- **年末必看的高口碑电影，拍透了“好人”最可怕的一面？** — 三联生活
-  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E5%B9%B4%E6%9C%AB%E5%BF%85%E7%9C%8B%E7%9A%84%E9%AB%98%E5%8F%A3%E7%A2%91%E7%94%B5%E5%BD%B1%EF%BC%8C%E6%8B%8D%E9%80%8F%E4%BA%86%E2%80%9C%E5%A5%BD%E4%BA%BA%E2%80%9D%E6%9C%80%E5%8F%AF%E6%80%95%E7%9A%84%E4%B8%80%E9%9D%A2%EF%BC%9F
 
 - **为什么你读了100本书，生活却没什么变化？** — Yousa DD
   > 大多数人的努力只有输入没有输出，缺少反馈闭环。闭环不是把事做完，是让判断变准。先执行，再观测，用结果校准下一次判断。
@@ -1288,51 +1247,74 @@
   https://www.williamlong.info/archives/7566.html
 
 
-## 国际 / 地缘（12 条）
+## 财经 / 宏观（11 条）
 
-- **能量奇点“洪荒 70”实现 19835 秒等离子体运行，打破日本 23 年纪录** — IT之家
-  > IT之家 12 月 11 日消息，今日下午 5 时 23 分，能量奇点自主研发的全高温超导托卡马克“洪荒 70”实现连续 19835 秒稳态长脉冲等离子体运行，约合 5 小时 30 分钟。这一时长打破了日本 TRIAM-1M 装置保持了 2
-  https://www.ithome.com/1/040/764.htm
+- **从资本造梦到泡沫退潮，低空经济开始重新算账** — 钛媒体
+  > 对于这个行业而言，泡沫退去并不是想象力的终结，而是产业真正开始接受市场检验的起点。
+  https://www.tmtpost.com/8238121.html
 
-- **下午察：创纪录巨贪“南京和珅”保护伞是谁？** — 联合早报
-  > 有“南京和珅”称号的中国小官巨贪杨有林本周被执行死刑，逾22亿元（人民币，下同，4.27亿新元）受贿金额打破中共建政以来的公开纪录。他很早就被举报是妻女入籍美国的“裸官”巨贪，却仍驰骋官场多年，令外界费解。受贿逾22亿元人民币 杨有林被执行
-  https://www.zaobao.com.sg/news/china/story20261211-10142085
+- **反对美国加快推动网联汽车安全法案 中国商务部约谈美车企** — 联合早报
+  > 中国商务部约谈美国车企，反对美国加快推动网联汽车安全法案。中国商务部发言人星期六（12月12日）在官网就约谈通用汽车等美国车企答记者问时说，长期以来，中国政府欢迎美国车企赴华投资兴业，并致力于提供稳定、公平和可预期的营商环境。发言人指出，反
+  https://www.zaobao.com.sg/news/china/story20261212-10145742
 
-- **G20峰会前欧洲政要密集访华 力求增强谈判筹码避免被边缘化** — 联合早报
-  > 二十国集团（G20）迈阿密峰会召开在即，德国、波兰及法国政要本周接连访华，就经贸关系及欧洲安全问题与中国展开磋商，为分歧持续的中欧关系寻求转圜空间。 受访学者分析，欧洲密集接触北京，既是为了避免在大国协商中被边缘化，也是为了在对华竞争加剧之
-  https://www.zaobao.com.sg/news/china/story20261211-10141851
+- **辅助生殖纳入医保 中国今年支持逾30万个婴儿诞生** — 联合早报
+  > 在辅助生殖纳入医保报销范围后，中国今年支持逾30万个新生儿的诞生。综合中国央视新闻和第一财经报道，据星期六（12月12日）召开的2026年全国医疗保障工作会议消息，中国国家医保局全面将适宜的辅助生殖项目纳入医保报销范围，今年1至11月全国医
+  https://www.zaobao.com.sg/news/china/story20261212-10144615
 
-- **习特四会前中美再举行国防部工作会晤** — 联合早报
-  > 中美两国元首预计在迈阿密二十国集团（G20）峰会会晤前，中美再次举行国防部工作会晤。中国国防部在官网公布，第20次中美国防部工作会晤星期四至五（12月10日至11日）在北京举行，中央军委国际军事合作办公室领导与美国防部助理国防部长帮办共同主
-  https://www.zaobao.com.sg/news/china/story20261211-10140721
+- **新东方公布疲弱财报后股价大跌** — 华尔街日报
+  > Tracy Qu 2024年8月1日15:31 CST 获取更多RSS：https://feedx.net https://feedx.run
+  https://cn.wsj.com/amp/articles/%E6%96%B0%E4%B8%9C%E6%96%B9%E5%85%AC%E5%B8%83%E7%96%B2%E5%BC%B1%E8%B4%A2%E6%8A%A5%E5%90%8E%E8%82%A1%E4%BB%B7%E5%A4%A7%E8%B7%8C-561840f2
 
-- **以色列新政府加强遏制定居者暴力 欧盟期待改善关系** — 联合早报(国际)
-  > 欧盟外交与安全政策高级代表卡拉斯说，以色列新政府有机会改变中东地区局势，欧盟期待与新政府建立建设性关系。综合路透社和法新社报道，卡拉斯星期五（12月11日）访问波兰首都华沙时透露，她在以色列新任外交部长拉皮德上任仅12分钟后就与他通电话，主
-  https://www.zaobao.com.sg/news/world/story20261211-10142661
+- **9月降息对美联储来说是政治上的“两难”** — 华尔街日报
+  > Nick Timiraos 2024年8月1日12:08 CST 美联储主席鲍威尔在美联储议息会议后召开的新闻发布会上说，利率目前将保持稳定，但降息“最快可能在9月份的下次会议上提出”。封面图片来源：Al Drago/Bloomberg
+  https://cn.wsj.com/amp/articles/9%E6%9C%88%E9%99%8D%E6%81%AF%E5%AF%B9%E7%BE%8E%E8%81%94%E5%82%A8%E6%9D%A5%E8%AF%B4%E6%98%AF%E6%94%BF%E6%B2%BB%E4%B8%8A%E7%9A%84-%E4%B8%A4%E9%9A%BE-d44c9e50
 
-- **消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持** — 联合早报(国际)
-  > （华盛顿综合电）五角大楼据报已将美国具备远程导弹打击能力的一支陆军部队，从欧洲调往太平洋地区。消息称，这项军事调动是美国战略重心转向中国的一环。 美联社周五（12月11日）引述多名美国官员的话报道有关调动。有官员说，这支以欧洲为任务重点的特
-  https://www.zaobao.com.sg/news/world/story20261211-10142236
+- **美国国债利息日均支出达35亿美元，关税收入仅覆盖不到两成** — 财富中文
+  > 财政部长斯科特·贝森特（左）与唐纳德·特朗普总统在白宫椭圆形办公室，摄于2026年10月7日。图片来源：Anna Moneymaker—Getty Images 2027财年刚过去三个月，美国财政部公布的举债数据已令债务鹰派深感不安。美国国
+  https://www.fortunechina.com/shangye/c/2026-12/12/content_478726.htm
 
-- **参院委员会否决高市减税法案 执政党延长国会会期图挽局** — 联合早报(国际)
-  > 日本首相高市早苗力推的消费税减税法案，因执政党在参议院未占多数席位而陷入苦战。在国会会期仅剩一天的星期五（12月11日），法案在参院特别委员会遭在野党委员一致反对，以19票对20票、一票之差未能过关。 由于国会会期将于星期六（12日）结束，
-  https://www.zaobao.com.sg/news/world/story20261211-10142396
+- **美国国防部与企业竞相储备物资，争夺国内工厂产能** — 财富中文
+  > 美国国防部长皮特·赫格塞思，摄于今年10月。美国国防部和民用制造商均依赖美国的工业基础，吸引私人资本投资新增国防产能，正是美国扩大工业基础的方式之一。图片来源：Al Drago—Bloomberg/Getty Images 美国制造企业正从
+  https://www.fortunechina.com/shangye/c/2026-12/11/content_478721.htm
 
-- **日本大幅增加未来5年防卫预算** — 联合早报(国际)
-  > 日本政府宣布，未来五年将投入66万3000亿日元用于军事开支，较上一轮防卫开支计划增加54%，但仍低于美国要求盟友将国防开支提高至国内生产总值3.5%的目标。 综合路透社和新华社报道，日本首相高市早苗星期五（12月11日）晚在记者会上说，拟
-  https://www.zaobao.com.sg/news/world/story20261211-10142568
+- **黄金在过去五轮美联储加息周期涨了四轮，投资者忽略了什么？** — 财富中文
+  > 2026年10月20日，新加坡，贵金属存储库The Reserve金库内Silver Bullion Pte Ltd. 持有的金条。图片来源：Edwin Koo/Bloomberg via Getty Images 投资者认为12月美联储再
+  https://www.fortunechina.com/shangye/c/2026-12/10/content_478705.htm
 
-- **基辅汽车爆炸致四死 乌军准将据报遇难** — 联合早报(国际)
-  > 乌克兰首都基辅市中心发生汽车爆炸事件，造成四人死亡，死者据报包括乌军一名准将及另外两名军官在内。乌克兰当局将事件定性为恐怖袭击，并指责俄罗斯企图破坏乌克兰的国家稳定。综合路透社和法新社报道，基辅市长克里琴科和警方星期五（12月11日）证实，
-  https://www.zaobao.com.sg/news/world/story20261211-10142470
+- **《经济学人》Pro 新闻简报：中国会拿下所有制造业吗？** — 经济学人
+  > The Economist Pro newsletter: Will China take all manufacturing?
+  https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing
 
-- **变革和克制：艾森科特上台意味着什么？** — 联合早报(国际)
-  > 以色列国防军前总参谋长艾森科特取代政治强人内坦亚胡成为总理，这个新面孔上台，对以色列和世界来说意味着什么？ 美以联盟或更和谐同步与内坦亚胡的强势相比，艾森科特的行事作风较为克制，也更愿配合美国总统特朗普统一步调。这意味着，以美之间的公开摩擦
-  https://www.zaobao.com.sg/news/world/story20261211-10140407
+- **巴西承诺进一步削减开支，投资者希望削减幅度更大** — 经济学人
+  > Brazil promises new cuts. Investors want a lot more
+  https://www.economist.com/the-americas/2026/12/10/brazil-promises-new-cuts-investors-want-a-lot-more
 
-- **特朗普私人俱乐部举行G20峰会 学者料形式大于实质** — 联合早报(国际)
-  > （华盛顿综合电）美国总统特朗普下周将在佛罗里达州迈阿密的私人高尔夫俱乐部主持二十国集团（G20）峰会。 尽管共和党在中期选举惨败令他沦为“跛脚鸭”总统，特朗普仍力图在世界舞台上展现排场与影响力，但分析员普遍认为，受限于国内政治实力削弱，这场
-  https://www.zaobao.com.sg/news/world/story20261211-10142437
+- **策引 2026 年度盘点：当市场冲高回落，规则守住了什么？** — 构建我的被动收入
+  > 截至 11 月 20 日，40 个官方模拟组合有 16 个上涨、24 个下跌。用相同的峰谷日期，对照 A股、美股和加密资产的净值与价格，再看每月投入一笔的不同结果。
+  https://www.bmpi.dev/money/myinvestpilot/2026_review/
+
+
+## 国际 / 地缘（6 条）
+
+- **在华被拘美籍学者妻子寄望其夫案列入习特四会议程** — 联合早报
+  > 美籍缅甸问题学者敏津今年6月在华被拘至今尚未被正式起诉，他的妻子担心丈夫安危，希望此案能列入下周习特四会的议程。 美国总统特朗普将下周在迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平进行今年第四次面对面会晤。敏津的妻子西尔维
+  https://www.zaobao.com.sg/news/china/story20261212-10145586
+
+- **期限临近数小时前参院通过拨款法案 美国政府避免停摆** — 联合早报(国际)
+  > （华盛顿综合电）美国参议院赶在政府拨款期限截止前数小时，批准了众议院已通过的短期拨款法案，让大多数联邦机构有经费维持运作至明年3月19日，避免政府停摆。美国联邦原拨款期限在星期五（12月11日）午夜截止，参议院在这数小时前，以82票比14票
+  https://www.zaobao.com.sg/news/world/story20261212-10145465
+
+- **以媒：以色列驻美大使将辞职** — 联合早报(国际)
+  > 以色列媒体报道，以色列驻美国大使莱特已告知新任总理艾森科特，他打算在未来几周内辞去驻美大使职务。 新华社引述以色列《国土报》星期五（12月11日）的报道称，消息人士透露，艾森科特政府正在考虑的驻美大使候选人，包括以色列外交官塔勒·贝克尔（T
+  https://www.zaobao.com.sg/news/world/story20261212-10145360
+
+- **美参院下周质询对华晶片出口漏洞 商务部长卢特尼克卸责财长贝森特** — 联合早报(国际)
+  > （华盛顿综合讯）美国国会参议院下周将就政府执行对华晶片出口管制的情况展开问责，面对议员不满，商务部长卢特尼克试图先发制人，将高端晶片流入中国的责任推给长年政敌——财政部长贝森特。 卢特尼克将于下星期四（12月17日）出席参议院银行委员会听证
+  https://www.zaobao.com.sg/news/world/story20261212-10145004
+
+- **数百粉丝献花悼念日本网红小猴Punch** — 联合早报(国际)
+  > 曾因怀抱毛绒玩具寻求陪伴而俘获全球网民心的日本小猴Punch日前突然离世，数百名含泪的粉丝星期六（12月12日）手捧鲜花和水果，涌向他生前所在的动物园悼念。小猕猴Punch星期五（11日）因疑似肠道感染在接受治疗期间去世，年仅1岁4个月。它
+  https://www.zaobao.com.sg/news/world/story20261212-10144708
 
 - **老树发新芽：九年老服务器焕新记** — 月光博客
   > 最近，我把一台已经购买使用了 9 年的美国云服务器彻底折腾了一遍：重新安装了操作系统，升级了各种软件，还顺便把一些服务也换成了新版。整个过程还算顺利，趁着刚刚升级的这点劲头，把这次折腾的经历记录下来。 这台服务器是我在 2017 年购买的，
@@ -1341,9 +1323,9 @@
 
 ## 新能源 / 汽车（3 条）
 
-- **正浩EcoFlow的“第二曲线”考题** — 钛媒体
-  > 眼下，行业正从移动储能单一产品的竞争转入“拼谁的系统更稳、更省、更懂家庭能源”，正浩能否继续稳居竞争牌桌中央，也要看其能否把研发与生态的叙事，变成被家庭用户信赖的能源底座。
-  https://www.tmtpost.com/8237252.html
+- **中国民航局征求意见：不得在机上使用充电宝** — 联合早报
+  > 中国民用航空局发布的征求意见函指出，民航局将严禁旅客在托运行李携带充电宝，飞机上也不得使用充电宝。中国民航局星期五（12月11日）在官网发布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》函件，寻求公众在12月24日前就规定向该局给
+  https://www.zaobao.com.sg/news/china/story20261212-10144766
 
 - **《华尔街日报》对特斯拉涉Autopilot事故风险的调查发现了什么？** — 华尔街日报
   > 特斯拉的Autopilot自动辅助驾驶技术主要基于摄像头进行感知，在业内可谓独树一帜，不少人长期担心其可靠性。《华尔街日报》搜集了200多起涉特斯拉Autopilot撞车事故的信息，相关视频和数据显示，上述担忧正在道路上显现，技术缺陷正给公
@@ -1354,21 +1336,21 @@
   https://blog.codingnow.com/2026/09/caves_of_qud.html
 
 
-## 游戏 / 娱乐（1 条）
+## 游戏 / 娱乐（3 条）
+
+- **Show HN: I built a retro game console for my kids** — Hacker News [324 pts]
+  https://simedw.com/2026/12/10/skiva-retro-console/
+
+- **光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化** — IT之家
+  > IT之家 12 月 12 日消息，光荣特库摩今日发布了《三国志》系列 40 周年纪念视频。并宣布《三国志 15》目前正在全力开发中，并表示新作将带来“前所未见的进化”。《三国志》系列于 1985 年 12 月 10 日推出首部作品，至今已有
+  https://www.ithome.com/1/041/043.htm
 
 - **点老救世记的深度体验** — 云风
   > 我最近重新玩了两百小时的《Dotage 点老救世记》，对这个游戏有了很多新的认识。之前是在今年初玩了一百多小时，对这款一个人花了十年以上时间做的游戏相当佩服。经过近 400 小时的游戏时间，我对这个游戏的理解慢慢发生了变化。有不少游戏设计方
   https://blog.codingnow.com/2026/10/dotage.html
 
 
-## 体育（1 条）
-
-- **长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行** — IT之家
-  > IT之家 12 月 11 日消息，长城汽车董事长魏建军今日发布视频，表示自己作为一名骑车近 40 年的摩友，就摩托车和产业政策，有些心里话和大家分享。魏建军回顾了建国后摩托车从进口到国产的历程，1986 年成为摩托车 13 年报废政策的重要
-  https://www.ithome.com/1/040/762.htm
-
-
-## 其他（65 条）
+## 其他（75 条）
 
 - **Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案** — 少数派
   > 文章代表作者个人观点 ...
@@ -1378,50 +1360,72 @@
   > 你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。
   https://sspai.com/post/93614
 
-- **当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事** — 少数派
-  > 12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...
-  https://sspai.com/post/120224
+- **固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？** — 钛媒体
+  > 中科海奥最新拿下IGBT均压专利。
+  https://www.tmtpost.com/8238170.html
 
-- **池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线** — 钛媒体
-  > 宝利国际的第二曲线就在眼前。
-  https://www.tmtpost.com/8237630.html
+- **独家｜轻舟智航两位高管离职，业务产生调整** — 钛媒体
+  > 核心客户调整、高管卸任，轻舟智航组织优化背后，智驾行业竞争格局加速收敛。
+  https://www.tmtpost.com/8237799.html
 
-- **告别规模安慰，出行市场进入盈利验证期** — 钛媒体
-  > 2026年出行行业并没有变坏，只是回到了更真实的经营环境。
-  https://www.tmtpost.com/8237674.html
+- **被挤压的中腰部茶饮：坚守已是胜利** — 钛媒体
+  > 坚持定位、控制规模，也是一种选择。
+  https://www.tmtpost.com/8237946.html
 
-- **顺丰代收货款潜行1460天** — 钛媒体
-  > 上到微博CEO，下到85岁独居老人。
-  https://www.tmtpost.com/8237355.html
+- **What the Old Internet Was and Why It Was Better** — Hacker News [73 pts]
+  https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html
 
-- **GLP-1竞争存在一条“暗线”** — 钛媒体
-  > 当所有人都在盯着效率这条明线时，GLP-1其实还隐藏了一条竞争暗线。
-  https://www.tmtpost.com/8237299.html
+- **Show HN: Building a Peer to Peer "Internet"** — Hacker News [74 pts]
+  https://github.com/plainprince/pwb
 
-- **Stop the STOP CSAM Act** — Hacker News [79 pts]
-  https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- **Which UK city leaves you with the most money after rent?** — Hacker News [28 pts]
+  https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026
 
-- **Radius** — Hacker News [87 pts]
-  https://earendil.com/posts/radius/
+- **Notes on the TRACE Act** — Hacker News [209 pts]
+  https://neilmacintyre.com/posts/trace-act/
 
-- **Compromising Global Passport, Visa and Immigration Systems** — Hacker News [293 pts]
-  https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+- **Where We Live, and Where We Don't** — Hacker News [4 pts]
+  https://wherewelive.bogachev.fr/
 
-- **IPLisp: A Lisp 1.5 written in IPL-V** — Hacker News [19 pts]
-  https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp
+- **How Diplomats See the World** — Hacker News [422 pts]
+  https://asteriskmag.com/issues/15/how-diplomats-see-the-world
 
-- **HashiCorp hasn't updated about the breach since 44 hours** — Hacker News [112 pts]
-  https://twitter.com/GergelyOrosz/status/2131369752366821563
+- **Theorems That Scale** — Hacker News [33 pts]
+  https://theorem.dev/blog/theorems-that-scale/
 
-- **Evangelion UI** — Hacker News [957 pts]
-  https://www.ff.bio/ui/evangelion
+- **Cosmopolitan v5.0** — Hacker News [353 pts]
+  https://github.com/jart/cosmopolitan/releases/tag/5.0.0
 
-- **The First Tandy Business Computer** — Hacker News [24 pts]
-  https://tandy10.com/
+- **科学家首次实现自由电子与光子之间的量子纠缠** — IT之家
+  > IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实现自由电子与光子之间的量子纠缠，并利用电子显微镜对这一纠缠态进行了制备和测量。相关成果已于当地时
+  https://www.ithome.com/1/041/052.htm
 
-- **SKYWALL** — Product Hunt
-  > &lt;p&gt; Set digital restrictions. Choose when and where to undo them &lt;/p&gt; &lt;p&gt; &lt;a href="https://www.prod
-  https://www.producthunt.com/products/skywall-2
+- **马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入** — IT之家
+  > IT之家 12 月 12 日消息，埃隆 · 马斯克旗下隧道挖掘公司 The Boring Company 今日宣布，已完成拉斯维加斯 Vegas Loop 地下交通网络的一段新隧道施工。这条隧道未来投入使用后，将为 Vegas Loop 新
+  https://www.ithome.com/1/041/050.htm
+
+- **GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃** — IT之家
+  > IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月 10 日发布调查更新称，攻击者在 2026 年 5 月发生的一起安全事件中，窃取了约 4300
+  https://www.ithome.com/1/041/049.htm
+
+- **微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版** — IT之家
+  > IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是
+  https://www.ithome.com/1/041/048.htm
+
+- **“马东铁”开通运营，中国标准轨距客运动车组首次在马来西亚投入商用** — IT之家
+  > IT之家 12 月 12 日消息，据央视新闻报道，今天（12 日），马来西亚东海岸铁路（ECRL，简称马东铁）一期工程 —— 哥打巴鲁至鹅唛段正式开通运营。作为中马高质量共建“一带一路”的旗舰项目，“马东铁”线路设计全长约 665 公里，一
+  https://www.ithome.com/1/041/046.htm
+
+- **这颗星球，总有一些生命让人念念不忘** — 爱范儿
+  > 一只虫，一朵花，一种藏在深海里的微小生命。
+
+有人看了一眼，就惦记上了。
+于是进山，下海，等待，寻找。拍到了，还想看得更清楚；看清楚了，又想知道更多。
+
+好奇是个奇妙的东西。起初只想弄明白一件小事，后来却走了很远的路。
+
+今年是骁龙与中国野
+  https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign
 
 - **Code Review？还Review个球啊！** — 掘金
   https://juejin.cn/post/7717548407396532267
@@ -1429,24 +1433,31 @@
 - **为什么越来越多人用Kong？** — 掘金
   https://juejin.cn/post/7717485594670432266
 
-- **Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？** — 掘金
-  https://juejin.cn/post/7716813283810541568
-
-- **一个中医用 Three.js 做了个能玩的 3D 天体模型，解开人体循环千年悖论** — 掘金
-  https://juejin.cn/post/7716924329208512531
+- **Flutter 准备重写 Android Hybrid Composition，终于啊！！** — 掘金
+  https://juejin.cn/post/7717572795618377743
 
 - **Android Studio 更新后 Gradle Sync 突然全挂：一次 NoSuchElementException 的完整排查** — 掘金
   https://juejin.cn/post/7717217322612555810
 
-- **Flutter 准备重写 Android Hybrid Composition，终于啊！！** — 掘金
-  https://juejin.cn/post/7717572795618377743
+- **本地死活复现不了的线上 Bug，让我扒开了前端监控的底裤** — 掘金
+  https://juejin.cn/post/7717177930342662185
 
 - **微软面试题：100个囚徒1个灯泡，没有任何通信，怎么确定所有人都来过？** — 掘金
   https://juejin.cn/post/7717510365617635363
 
-- **[分享创造] 邀请大家体验《回笺》App** — V2EX
-  > 大家好，我是一名独立开发的新人，最近在 iOS 上架了一款叫「回笺」的匿名树洞社交 App，想恳请大家莅临体验一下，听听大家的各种声音与建议。 「回笺」（huí jiān）原是回信、复信的雅称，指写在精美小信纸上的回复。拿它当名字，想法很简
-  https://www.v2ex.com/t/1264012#reply0
+- **TypeScript 创始人使用 MoonBit 实现黎曼猜想证明器** — 掘金
+  https://juejin.cn/post/7717667079604600882
+
+- **选错语言重写半年：Rust 还是 Go ？** — 掘金
+  https://juejin.cn/post/7717195211491590182
+
+- **[机械键盘] [记录]-2026-12-12 键盘的异常亮光** — V2EX
+  > 从下午出现的问题 只有最下面的一行亮背光 倒是不影响使用 甚至挺有个性的... 具体什么原因 得自己瞧瞧
+  https://www.v2ex.com/t/1264198#reply0
+
+- **[问与答] 请问大佬，我想注册一个电报号** — V2EX
+  > 手里号码收不到短信，这个问题怎么解决
+  https://www.v2ex.com/t/1264195#reply0
 
 - **2027 年极有可能是有记录以来最热的一年** — Solidot
   > 英国气象局警告 2027 年极有可能是有记录以来最热的一年。2027 年全球平均气温预计将比 1850-1900 年平均水平高 1.58°C-1.82°C，中值为高 1.70°C。如果这一预计正确，这将是全球气温连续第五年比 1850 年以
@@ -1468,21 +1479,17 @@
   > 感谢 @千里猫 同学在论坛爆料：0 元拿下一年 .cv 顶级根域名（ola.cv），免信用卡实测可用且可托管 CF 刚实测成功，.cv 域名注册商 ola.cv 放了个首年立减 $10 的优惠码，正常 7 位以上的标准域名原价就是 $10，
   https://www.appinn.com/eggs-1year-cv-domain/
 
-- **2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566** — 小众软件
-  > 2026 年 12 月 8 日，微软发布了今年最后一次 Windows 11 常规月度更新（KB5135566）。 微软终于开始修复 + 优化 Windows 11用户每天都在使用的基础功能了。 其中青小蛙已经在前几天体验过全新 Windo
-  https://www.appinn.com/windows-11-update-kb5135566/
-
 - **从模仿到自我纠错：Keeta客服模型的RSI实践** — 美团技术
   > 一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。
   https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html
 
-- **万科债券持有人否决三年展期方案 同意给予30个工作日宽限期** — 联合早报
-  > 中国房地产开发商万科的一笔境内债券将在下星期二（12月15日）到期。债券持有人否决了万科将大部分本金展期三年的方案，但同意给予偿付宽限期。据路透社报道，星期五（12月11日）披露的一份文件显示，这笔债券尚有12亿元人民币（2.3亿新元）本金
-  https://www.zaobao.com.sg/news/china/story20261211-10141503
+- **14名中国公民在塞尔维亚军工厂爆炸事故受伤送医** — 联合早报
+  > 中国官方通报，有14名中国公民在塞尔维亚军工厂爆炸事故中受伤送医。新华社客户端星期六（12月12日）引述中国驻塞尔维亚大使馆消息称，受当天凌晨发生在塞尔维亚首都贝尔格莱德郊区的军工厂爆炸事故波及，目前有14名中国公民留院治疗。塞尔维亚首都贝
+  https://www.zaobao.com.sg/news/china/story20261212-10145657
 
-- **欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税** — 联合早报(国际)
-  > 欧盟成员国达成协议，大幅提高烟草产品的最低税率，并首次将电子烟及尼古丁袋等产品纳入征税范围。 法新社报道，欧盟各国财政部长星期五（12月11日）在布鲁塞尔开会，通过烟草税制重大改革方案。新规将从2028年起逐步实施，并于2032年全面生效。
-  https://www.zaobao.com.sg/news/world/story20261211-10142385
+- **世界最长寿人瑞辞世 享年117岁** — 联合早报(国际)
+  > （伦敦综合电）经历过两次世界大战、足迹遍及全球并熬过冠病疫情的世界最年长人瑞、英国妇人卡特勒姆，星期四（12月10日）在英格兰一家养老院安详辞世，享年117岁又111天。 根据国际人瑞验证组织长寿探索（Longeviquest）的纪录，卡特
+  https://www.zaobao.com.sg/news/world/story20261212-10145495
 
 - **单一能源不够用！风能与太阳能联手，让电力变得更便宜** — MIT科技评论
   > （来源：麻省理工科技评论）一段良好的合作关系，往往能产生奇妙的效果，尤其是当双方的优势恰好能够互补时。想到这样的组合，我会想到花生酱与果酱、《末路狂花》（Thelma and Louise），当然，还有风能与太阳能。众所周知，太阳不会时时刻
@@ -1504,14 +1511,20 @@
   > 7月份，一项衡量中国工厂活动的非官方指标九个月来首次跌入萎缩区间。 图片来源：str/Agence France-Presse/Getty Images
   https://cn.wsj.com/amp/articles/%E8%B4%A2%E6%96%B07%E6%9C%88%E4%BB%BD%E4%B8%AD%E5%9B%BDpmi%E6%95%B0%E6%8D%AE%E6%98%BE%E7%A4%BA%E5%88%B6%E9%80%A0%E4%B8%9A%E6%81%B6%E5%8C%96-225a2c74
 
-- **这个没幸福过的人，何以教会人们如何去爱？** — 三联生活
-  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E8%BF%99%E4%B8%AA%E6%B2%A1%E5%B9%B8%E7%A6%8F%E8%BF%87%E7%9A%84%E4%BA%BA%EF%BC%8C%E4%BD%95%E4%BB%A5%E6%95%99%E4%BC%9A%E4%BA%BA%E4%BB%AC%E5%A6%82%E4%BD%95%E5%8E%BB%E7%88%B1%EF%BC%9F
+- **被白领中产买爆的“网红褪黑素”，何以跌下神坛？** — 三联生活
+  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E8%A2%AB%E7%99%BD%E9%A2%86%E4%B8%AD%E4%BA%A7%E4%B9%B0%E7%88%86%E7%9A%84%E2%80%9C%E7%BD%91%E7%BA%A2%E8%A4%AA%E9%BB%91%E7%B4%A0%E2%80%9D%EF%BC%8C%E4%BD%95%E4%BB%A5%E8%B7%8C%E4%B8%8B%E7%A5%9E%E5%9D%9B%EF%BC%9F
 
-- **熬过大学和北漂，我被最亲密的“天才女友”背刺了** — 三联生活
-  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E7%86%AC%E8%BF%87%E5%A4%A7%E5%AD%A6%E5%92%8C%E5%8C%97%E6%BC%82%EF%BC%8C%E6%88%91%E8%A2%AB%E6%9C%80%E4%BA%B2%E5%AF%86%E7%9A%84%E2%80%9C%E5%A4%A9%E6%89%8D%E5%A5%B3%E5%8F%8B%E2%80%9D%E8%83%8C%E5%88%BA%E4%BA%86
+- **三联×财新通：未来3年，普通人能提前布局哪些机会？** — 三联生活
+  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%B8%89%E8%81%94%C3%97%E8%B4%A2%E6%96%B0%E9%80%9A%EF%BC%9A%E6%9C%AA%E6%9D%A53%E5%B9%B4%EF%BC%8C%E6%99%AE%E9%80%9A%E4%BA%BA%E8%83%BD%E6%8F%90%E5%89%8D%E5%B8%83%E5%B1%80%E5%93%AA%E4%BA%9B%E6%9C%BA%E4%BC%9A%EF%BC%9F
 
-- **《此刻的生活》：身份之下，处境之中** — 三联生活
-  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E3%80%8A%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E3%80%8B%EF%BC%9A%E8%BA%AB%E4%BB%BD%E4%B9%8B%E4%B8%8B%EF%BC%8C%E5%A4%84%E5%A2%83%E4%B9%8B%E4%B8%AD
+- **人一旦开始阅读，就很难停下来** — 三联生活
+  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%BA%BA%E4%B8%80%E6%97%A6%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB%EF%BC%8C%E5%B0%B1%E5%BE%88%E9%9A%BE%E5%81%9C%E4%B8%8B%E6%9D%A5
+
+- **最懂松弛感的都市丽人，又捧出了一个穿搭界“顶流”？** — 三联生活
+  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E6%9C%80%E6%87%82%E6%9D%BE%E5%BC%9B%E6%84%9F%E7%9A%84%E9%83%BD%E5%B8%82%E4%B8%BD%E4%BA%BA%EF%BC%8C%E5%8F%88%E6%8D%A7%E5%87%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E7%A9%BF%E6%90%AD%E7%95%8C%E2%80%9C%E9%A1%B6%E6%B5%81%E2%80%9D%EF%BC%9F
+
+- **为什么学会一门外语，再学一门就容易了？** — 三联生活
+  http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%B8%BA%E4%BB%80%E4%B9%88%E5%AD%A6%E4%BC%9A%E4%B8%80%E9%97%A8%E5%A4%96%E8%AF%AD%EF%BC%8C%E5%86%8D%E5%AD%A6%E4%B8%80%E9%97%A8%E5%B0%B1%E5%AE%B9%E6%98%93%E4%BA%86%EF%BC%9F
 
 - **《塞耳彭自然史》前言 —— 周作人** — 读库
   http://weixin.sogou.com/weixin?type=2&query=%E8%AF%BB%E5%BA%93%E5%B0%8F%E6%8A%A5+%E3%80%8A%E5%A1%9E%E8%80%B3%E5%BD%AD%E8%87%AA%E7%84%B6%E5%8F%B2%E3%80%8B%E5%89%8D%E8%A8%80%20%E2%80%94%E2%80%94%20%E5%91%A8%E4%BD%9C%E4%BA%BA
@@ -1536,9 +1549,9 @@
   > To B 还是 To C？这个问题本身就问错了。标签是沟通工具，不该替你做决策。
   https://yousali.com/posts/20260325-choosing-labels-not-tracks/
 
-- **英国商界对于是否重新加入欧盟意见不一** — 经济学人
-  > British business is divided on whether to rejoin the EU
-  https://www.economist.com/britain/2026/12/10/british-business-is-divided-on-whether-to-rejoin-the-eu
+- **食物应该在桌上放多久？** — 经济学人
+  > How long should you leave food on the table?
+  https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table
 
 - **2026-12-11 Hacker News Top Stories** — SuperTechFans
   > 2026-12-11 Hacker News Top Stories # OpenFreeMap 核账发现，一笔 1,000 美元赞助只到账 60 美元；GitHub 团队随后称该漏洞影响不到 20 名维护者、合计略低于 2 万美元，修复正
@@ -1580,16 +1593,28 @@
   > 封面图拍摄于周末去径山双溪露营用无人机拍的效果，整体景色不错，不过我感觉蚊子有点多了，看看绿色挺好的，我把视频的效果放到后面去大伙可以瞧瞧。 记录每周看到的接地气的潮流技术，筛选后发布于此，觉得不错可关注此周刊，方便获取更新通知 潮流工具 
   https://weekly.tw93.fun/posts/286/
 
-- **Hydrow Discount Code: Save Up to $150 | December 2026** — Wired
-  > Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.
-  https://www.wired.com/story/hydrow-discount-code/
+- **Teenage Engineering’s KO-Amp is almost a knockout** — The Verge
+  > The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. An
+  https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review
 
-- **HelloFresh Promo Codes: 55% Off for December 2026** — Wired
-  > Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and disco
-  https://www.wired.com/story/hellofresh-coupon/
+- **Time to get back into Fortnite** — The Verge
+  > Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here
+  https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer
+
+- **The Verge’s 2026 holiday gift guide** — The Verge
+  > Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a w
+  https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
+
+- **The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets** — Wired
+  > Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading
+  https://www.wired.com/story/gifts-for-book-lovers/
+
+- **Uber Eats Promo Codes: $15 Off│December 2026** — Wired
+  > Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your del
+  https://www.wired.com/story/uber-eats-promo-code/
 
 - **Jensen Huang had another bad day in Congress** — TechCrunch
-  > "I don't know if it's criminal activity or just incredible neglience," Rep. Pat Fallon told reporters. "It's just nothin
+  > "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothi
   https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
 
 - **Papers &amp; reports** — Epoch AI
